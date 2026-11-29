@@ -21,7 +21,8 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="scripts/screenshot-links.js" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -49,9 +50,9 @@
         <!-- release-pill:start -->
         <a class="release-pill" href="#whats-new"><span>New</span>Actua 2.9.0 is out →</a>
         <!-- release-pill:end -->
-        <div class="eyebrow">NOW ON GOOGLE PLAY · OPEN SOURCE</div>
+        <div class="eyebrow">FREE AND OPEN SOURCE</div>
         <h1>Actual Budget,<br><span>made for Android.</span></h1>
-        <p class="hero-text">Actua is a native Android client for <strong>Actual Budget</strong>, built with Kotlin and Jetpack Compose. Use standalone on-device budgets with encrypted Google Drive or WebDAV backup, or connect to your self-hosted server for seamless sync.</p>
+        <p class="hero-text">Start a budget on your phone or sync with your existing <strong>Actual Budget</strong> server. Explore the built-in demo budget with no server setup.</p>
         <div class="actions">
           <a class="button primary" href="https://play.google.com/store/apps/details?id=com.azimulkabir.actua">
             <svg class="icon-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19a1 1 0 0 0 1.5.87l16-9.5a1 1 0 0 0 0-1.74l-16-9.5A1 1 0 0 0 4 2.5z"/></svg>
@@ -62,7 +63,7 @@
             GitHub Releases
           </a>
         </div>
-        <p class="fine-print">Now on Google Play · Android 9+ · Free & open source · GPLv3 licensed</p>
+        <p class="fine-print">Android 9+ · GPLv3 licensed</p>
       </div>
       <div class="hero-visual" aria-label="Actua app screenshots">
         <div class="phone phone-back"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/accounts.jpg"><img src="images/screenshots/light/accounts.jpg" alt="Actua accounts screen" width="670" height="1489"></picture></div>
@@ -143,23 +144,28 @@
       </div>
       <div class="screenshot-grid">
         <a href="images/screenshots/light/budget.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/budget.jpg"><img src="images/screenshots/light/budget.jpg" alt="Actua budget plan view with category targets and progress" width="670" height="1489" loading="lazy"></picture><span>Budget</span></a>
-        <a href="images/screenshots/light/budget-table.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/budget-table.jpg"><img src="images/screenshots/light/budget-table.jpg" alt="Actua budget table view with budgeted, spent and balance columns" width="670" height="1489" loading="lazy"></picture><span>Budget table</span></a>
-        <a href="images/screenshots/light/budget-accent.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/budget-accent.jpg"><img src="images/screenshots/light/budget-accent.jpg" alt="Actua budget table in the accent color, with overspending still in red" width="670" height="1489" loading="lazy"></picture><span>Accent color budget</span></a>
         <a href="images/screenshots/light/home.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/home.jpg"><img src="images/screenshots/light/home.jpg" alt="Actua Home dashboard with favorites and upcoming bills" width="670" height="1489" loading="lazy"></picture><span>Home</span></a>
-        <a href="images/screenshots/light/accounts.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/accounts.jpg"><img src="images/screenshots/light/accounts.jpg" alt="Actua accounts overview with favorites and group totals" width="670" height="1489" loading="lazy"></picture><span>Accounts</span></a>
         <a href="images/screenshots/light/transactions.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/transactions.jpg"><img src="images/screenshots/light/transactions.jpg" alt="Actua transaction list with splits and reconciled transactions" width="670" height="1489" loading="lazy"></picture><span>Transactions</span></a>
-        <a href="images/screenshots/light/add-transaction.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/add-transaction.jpg"><img src="images/screenshots/light/add-transaction.jpg" alt="Actua add transaction screen" width="670" height="1489" loading="lazy"></picture><span>Add transaction</span></a>
-        <a href="images/screenshots/light/receipt-dialog.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/receipt-dialog.jpg"><img src="images/screenshots/light/receipt-dialog.jpg" alt="Actua scanning a receipt on an existing transaction, with the choice to attach the photo only or replace the details" width="670" height="1489" loading="lazy"></picture><span>Receipt scan</span></a>
-        <a href="images/screenshots/light/receipt-split.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/receipt-split.jpg"><img src="images/screenshots/light/receipt-split.jpg" alt="Actua offering to split a scanned receipt's tax and items into separate lines" width="670" height="1489" loading="lazy"></picture><span>Receipt splits</span></a>
         <a href="images/screenshots/light/reports.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/reports.jpg"><img src="images/screenshots/light/reports.jpg" alt="Actua spending-by-category report" width="670" height="1489" loading="lazy"></picture><span>Reports</span></a>
-        <a href="images/screenshots/light/net-worth.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/net-worth.jpg"><img src="images/screenshots/light/net-worth.jpg" alt="Actua net worth and cash flow reports" width="670" height="1489" loading="lazy"></picture><span>Net worth & cash flow</span></a>
-        <a href="images/screenshots/light/credit-card.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/credit-card.jpg"><img src="images/screenshots/light/credit-card.jpg" alt="Actua credit card with billing cycle and statement balance" width="670" height="1489" loading="lazy"></picture><span>Credit cards</span></a>
-        <a href="images/screenshots/light/bills-calendar.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/bills-calendar.jpg"><img src="images/screenshots/light/bills-calendar.jpg" alt="Actua bills calendar" width="670" height="1489" loading="lazy"></picture><span>Bills calendar</span></a>
-        <a href="images/screenshots/light/schedules.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/schedules.jpg"><img src="images/screenshots/light/schedules.jpg" alt="Actua scheduled transactions" width="670" height="1489" loading="lazy"></picture><span>Schedules</span></a>
-        <a href="images/screenshots/light/rules.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/rules.jpg"><img src="images/screenshots/light/rules.jpg" alt="Actua rules for automatic categorization" width="670" height="1489" loading="lazy"></picture><span>Rules</span></a>
-        <a href="images/screenshots/light/loan.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/loan.jpg"><img src="images/screenshots/light/loan.jpg" alt="Actua loan account with payoff progress, interest rate and projected payoff" width="670" height="1489" loading="lazy"></picture><span>Loans</span></a>
-        <a href="images/screenshots/light/widgets.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/widgets.jpg"><img src="images/screenshots/light/widgets.jpg" alt="Actua home-screen widgets: budget snapshot, favourite categories, account balances, upcoming schedules, spending charts and quick actions" width="670" height="1489" loading="lazy"></picture><span>Widgets</span></a>
       </div>
+      <details class="screenshot-gallery">
+        <summary>View more screenshots</summary>
+        <div class="screenshot-grid">
+          <a href="images/screenshots/light/budget-table.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/budget-table.jpg"><img src="images/screenshots/light/budget-table.jpg" alt="Actua budget table view with budgeted, spent and balance columns" width="670" height="1489" loading="lazy"></picture><span>Budget table</span></a>
+          <a href="images/screenshots/light/budget-accent.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/budget-accent.jpg"><img src="images/screenshots/light/budget-accent.jpg" alt="Actua budget table in the accent color, with overspending still in red" width="670" height="1489" loading="lazy"></picture><span>Accent color budget</span></a>
+          <a href="images/screenshots/light/accounts.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/accounts.jpg"><img src="images/screenshots/light/accounts.jpg" alt="Actua accounts overview with favorites and group totals" width="670" height="1489" loading="lazy"></picture><span>Accounts</span></a>
+          <a href="images/screenshots/light/add-transaction.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/add-transaction.jpg"><img src="images/screenshots/light/add-transaction.jpg" alt="Actua add transaction screen" width="670" height="1489" loading="lazy"></picture><span>Add transaction</span></a>
+          <a href="images/screenshots/light/receipt-dialog.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/receipt-dialog.jpg"><img src="images/screenshots/light/receipt-dialog.jpg" alt="Actua scanning a receipt on an existing transaction, with the choice to attach the photo only or replace the details" width="670" height="1489" loading="lazy"></picture><span>Receipt scan</span></a>
+          <a href="images/screenshots/light/receipt-split.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/receipt-split.jpg"><img src="images/screenshots/light/receipt-split.jpg" alt="Actua offering to split a scanned receipt's tax and items into separate lines" width="670" height="1489" loading="lazy"></picture><span>Receipt splits</span></a>
+          <a href="images/screenshots/light/net-worth.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/net-worth.jpg"><img src="images/screenshots/light/net-worth.jpg" alt="Actua net worth and cash flow reports" width="670" height="1489" loading="lazy"></picture><span>Net worth & cash flow</span></a>
+          <a href="images/screenshots/light/credit-card.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/credit-card.jpg"><img src="images/screenshots/light/credit-card.jpg" alt="Actua credit card with billing cycle and statement balance" width="670" height="1489" loading="lazy"></picture><span>Credit cards</span></a>
+          <a href="images/screenshots/light/bills-calendar.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/bills-calendar.jpg"><img src="images/screenshots/light/bills-calendar.jpg" alt="Actua bills calendar" width="670" height="1489" loading="lazy"></picture><span>Bills calendar</span></a>
+          <a href="images/screenshots/light/schedules.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/schedules.jpg"><img src="images/screenshots/light/schedules.jpg" alt="Actua scheduled transactions" width="670" height="1489" loading="lazy"></picture><span>Schedules</span></a>
+          <a href="images/screenshots/light/rules.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/rules.jpg"><img src="images/screenshots/light/rules.jpg" alt="Actua rules for automatic categorization" width="670" height="1489" loading="lazy"></picture><span>Rules</span></a>
+          <a href="images/screenshots/light/loan.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/loan.jpg"><img src="images/screenshots/light/loan.jpg" alt="Actua loan account with payoff progress, interest rate and projected payoff" width="670" height="1489" loading="lazy"></picture><span>Loans</span></a>
+          <a href="images/screenshots/light/widgets.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/widgets.jpg"><img src="images/screenshots/light/widgets.jpg" alt="Actua home-screen widgets: budget snapshot, favourite categories, account balances, upcoming schedules, spending charts and quick actions" width="670" height="1489" loading="lazy"></picture><span>Widgets</span></a>
+        </div>
+      </details>
     </section>
 
     <section id="supporters" class="section supporters">
@@ -221,7 +227,7 @@
         <div>
           <div class="eyebrow">GET ACTUA</div>
           <h2>Try Actua today.</h2>
-          <p>Install Actua from Google Play for automatic updates. You can also download the APK from GitHub Releases, or add Actua to Obtainium for update notifications and in-place upgrades. No server yet? Explore the app with the built-in local demo budget.</p>
+          <p>Install Actua from Google Play for automatic updates. You can also download the APK from GitHub Releases, or add Actua to Obtainium for update notifications and in-place upgrades.</p>
         </div>
         <div class="download-actions">
           <a class="button primary full-width" href="https://play.google.com/store/apps/details?id=com.azimulkabir.actua">
@@ -277,7 +283,7 @@
       <details><summary>Does Actua work offline?</summary><p>Yes. Standalone budgets operate 100% locally on your device without an internet connection. When connected to an Actual Budget server, Actua keeps an on-device copy for offline use and synchronizes changes with encrypted sync whenever you're back online.</p></details>
       <details><summary>How do backups work?</summary><p>Actua keeps rolling automatic local backups on your device. For cloud safety, you can optionally enable Google Drive backups, or backups to a WebDAV server such as Nextcloud, ownCloud or a NAS, protected by client-side AES-256-GCM encryption with your own passphrase (PBKDF2). Because encryption happens entirely on your device before upload, the storage provider never sees your budget data.</p></details>
       <details><summary>Is it safe to connect Actua to my budget?</summary><p>Actua can write changes to your synchronized Actual budget. We recommend backing up important budgets before connecting a new client, and reporting any unexpected sync behavior on GitHub.</p></details>
-      <details><summary>Does Actua collect my data or show ads?</summary><p>No. Actua has no analytics, ads, or third-party tracking. Your budget data only ever goes to the Actual server you configure, and credentials are stored securely in the Android Keystore. Receipt scanning in the Google Play version reads photos on your phone with Google ML Kit, which may send technical diagnostics to Google, never your receipt or budget data. Read the full <a href="/privacy.html">privacy policy</a> for details.</p></details>
+      <details><summary>Does Actua collect my data or show ads?</summary><p>No. Actua has no analytics, ads, or third-party tracking. Standalone budgets stay on your device unless you choose to export or back them up. Actua syncs with the Actual server you configure and encrypts optional Google Drive and WebDAV backups on your device before upload. Credentials are stored in the Android Keystore. Receipt scanning in the Google Play and GitHub release builds processes photos on your device with Google ML Kit. ML Kit may send technical diagnostics to Google, while receipt and budget data stay out of those diagnostics. Read the full <a href="/privacy.html">privacy policy</a> for details.</p></details>
       <details><summary>What Android version do I need?</summary><p>Actua requires Android 9 or newer. Dynamic Material You theming is available on Android 12+.</p></details>
       <details><summary>Where can I report a problem or request a feature?</summary><p>Open an issue on <a href="https://github.com/azimul-kabir/actua/issues/new/choose">GitHub</a>, or join <a href="https://discord.gg/FhedEyP97f">Discord</a> to discuss it with the community.</p></details>
       <details><summary>Can I install Actua from Google Play?</summary><p>Yes. <a href="https://play.google.com/store/apps/details?id=com.azimulkabir.actua">Actua is on Google Play</a> for everyone, with automatic updates. You can also download the same build as an APK from GitHub Releases, or use Obtainium.</p></details>
