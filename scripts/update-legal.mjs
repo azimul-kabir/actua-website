@@ -243,13 +243,13 @@ function buildHtml(doc, { title, lastUpdated, html }) {
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/images/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-  <link rel="stylesheet" href="/style.css?v=6">
+  <link rel="stylesheet" href="/style.css?v=7">
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="/" aria-label="Actua home">
       <img class="brand-mark" src="/images/actua-icon.svg" alt="" width="38" height="38">
-      <span>Actua</span>
+      <span>actua</span>
     </a>
     <nav>
       <a href="/#features">Features</a>
@@ -284,7 +284,7 @@ function buildHtml(doc, { title, lastUpdated, html }) {
 
   <footer>
     <div class="footer-about">
-      <div class="footer-brand"><img class="brand-mark" src="/images/actua-icon.svg" alt="" width="32" height="32"><strong>Actua</strong></div>
+      <div class="footer-brand"><img class="brand-mark" src="/images/actua-icon.svg" alt="" width="32" height="32"><strong>actua</strong></div>
       <p>Native Android app for Actual Budget.<br>Built by <a href="https://www.azimulkabir.com">Azimul Kabir Apu</a> with community feedback.</p>
     </div>
     <div class="footer-links">

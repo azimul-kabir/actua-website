@@ -1,12 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
-  <title id="title">Actua Fold A</title>
-  <desc id="desc">An abstract monoline A with folded breaks on both legs and a floating allocation chevron.</desc>
-  <rect width="1024" height="1024" fill="#4B18D1"/>
-  <g fill="none" stroke="#FFFDF5" stroke-width="60" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M270 748 320 635"/>
-    <path d="M400 470 452 338c24-54 96-54 120 0l52 132"/>
-    <path d="M704 635 753 748"/>
-    <path d="M370 560 482 650c18 14 42 14 60 0l112-90"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" role="img" aria-labelledby="title desc">
+  <title id="title">Actua Cutout</title>
+  <desc id="desc">A solid lowercase a with a single triangular cut, in cream on indigo.</desc>
+  <rect width="1254" height="1254" rx="282" fill="#4B18D1"/>
+  <g transform="translate(7 18) translate(620 609) scale(.828) translate(-620 -609)">
+    <path fill="#FFF8EC" fill-rule="evenodd" d="M587 314h190c88 0 160 71 160 160v404c0 14-10 24-24 24H754c-13 0-24-11-24-24v-34c-37 39-82 59-133 59h-72c-128 0-234-123-234-274 0-173 133-315 296-315Zm-121 392c-11 11-2 29 13 29h224c10 0 18-8 18-18V497c0-15-18-23-29-12Z"/>
   </g>
 </svg>
