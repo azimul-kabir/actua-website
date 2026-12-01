@@ -96,6 +96,8 @@
 
         <p>Actua can post notifications only when you turn them on: credit-card payment reminders, scheduled-transaction reminders, and a notification for each captured transaction. They are created on your device from your budget data and never sent through a notification service. Scheduled-transaction reminders and capture notifications hide their details on a secure lock screen.</p>
 
+        <p>While you finish an OpenID sign-in in your browser, Actua shows a short-lived &quot;Waiting for sign-in&quot; notification. It keeps Actua running so it can receive the sign-in result from your server, contains no account or budget details, and disappears when sign-in finishes or after a few minutes. For this Actua declares Android's <code>FOREGROUND_SERVICE</code> permission, a normal permission that shows no prompt.</p>
+
         <h2 id="local-network-access">Local network access</h2>
 
         <p>On Android 17 and later, Actua asks for Nearby devices (local network) access only when your Actual server's address is on your local network. It is used only to reach that server.</p>
@@ -108,7 +110,7 @@
 
         <h2 id="diagnostics">Diagnostics</h2>
 
-        <p>Actua keeps a short log of recent app activity on your device (Settings → About → Diagnostics) to help troubleshoot problems: crashes, failed actions, screens opened, syncs and server requests. It records error types, code locations, request paths, status codes, timings and counts only. It never records error text, your server address, passwords, tokens, encryption keys or budget data. Entries older than seven days are deleted, and you can clear the log at any time. The log never leaves your device unless you copy, save or email the report yourself.</p>
+        <p>Actua keeps a short log of recent app activity on your device (Settings → About → Diagnostics) to help troubleshoot problems: crashes, failed actions, screens opened, syncs, server requests and the steps of an OpenID sign-in (for example that the browser returned to Actua and how long it took). It records error types, code locations, request paths, status codes, timings and counts only. It never records error text, your server address, passwords, tokens, encryption keys or budget data. Entries older than seven days are deleted, and you can clear the log at any time. The log never leaves your device unless you copy, save or email the report yourself.</p>
 
         <h2 id="backups-and-google-drive">Backups and Google Drive</h2>
 
