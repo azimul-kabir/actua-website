@@ -112,6 +112,10 @@
 
         <p>Actua keeps a short log of recent app activity on your device (Settings → About → Diagnostics) to help troubleshoot problems: crashes, failed actions, screens opened, syncs, server requests and the steps of an OpenID sign-in (for example that the browser returned to Actua and how long it took). It records error types, code locations, request paths, status codes, timings and counts only. It never records error text, your server address, passwords, tokens, encryption keys or budget data. Entries older than seven days are deleted, and you can clear the log at any time. The log never leaves your device unless you copy, save or email the report yourself.</p>
 
+        <h2 id="settings-backup">Settings backup</h2>
+
+        <p>Backups → Settings backup saves this phone's Actua settings (display, home and tab layout, notification capture patterns and keywords, import rules, app lock choices and similar) to a file you choose. The file is encrypted on the phone with a password you enter, using the same client-side encryption as other backups, and Actua does not send it anywhere: you decide where to keep it. It does not contain your budget. Backup passwords, Google Drive and WebDAV sign-in, trusted certificates, the receipt photo folder permission, widgets and notification access are never included. If you turn on &quot;Include server login&quot;, the file also holds your server sign-in token, any custom headers and the budget encryption keys, only inside the encrypted file; anyone with the file and its password can use them, so keep it private.</p>
+
         <h2 id="backups-and-google-drive">Backups and Google Drive</h2>
 
         <p>Automatic local backups stay in private app storage on your device and are not uploaded anywhere unless you configure an optional destination.</p>
