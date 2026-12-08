@@ -100,7 +100,7 @@
 
         <h2 id="local-network-access">Local network access</h2>
 
-        <p>On Android 17 and later, Actua asks for Nearby devices (local network) access only when your Actual server's address is on your local network. It is used only to reach that server.</p>
+        <p>On Android 17 and later, Actua asks for Nearby devices (local network) access when you connect to an Actual server, WebDAV server, or OpenAI-compatible receipt scanning endpoint on your local network.</p>
 
         <h2 id="no-analytics-ads-or-tracking">No analytics, ads or tracking</h2>
 
@@ -147,16 +147,23 @@
         <p>Actua can read a receipt photo to suggest a payee, date and total:</p>
 
         <ul>
-          <li>The photo is read on your phone with Google ML Kit's text recognition, using a model that is bundled with the app. Actua does not upload the photo or the text read from it, and nothing is sent to the Actua developers.</li>
+          <li>The photo is read on your phone with Google ML Kit's text recognition, using a model that is bundled with the app. With the default on-device parser, Actua does not upload the receipt image or recognized text.</li>
           <li><strong>Google may receive technical diagnostics from ML Kit.</strong> The ML Kit library that does the reading can send technical diagnostics and usage data to Google over HTTPS: for example the phone model and Android version, Actua's package name and version, an installation identifier that is not meant to identify you, and how long a scan took or whether it failed. Google's ML Kit documentation lists this data and says it is not passed on to other companies. The data Google lists is technical metadata; it does not list receipt photos, recognized text or budget data. Actua cannot switch this reporting off. We have not confirmed that ML Kit's bundled text recognition models send it, because Google's list does not cover them, so this describes what the library can do. See <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener noreferrer">Google's ML Kit data disclosure</a>.</li>
-          <li>A photo you take is written to the app's temporary cache only while it is read, and is deleted straight after unless you choose to keep it (see below). A photo you pick from your gallery is read in place and not copied. Actua does not keep the recognized text.</li>
-          <li>You can also share a screenshot or photo to Actua from another app, such as a payment app's bill details. It is read the same way, through the temporary access Android grants for that image, and is not copied unless you choose to keep it.</li>
+          <li>A photo you take is written to the app's temporary cache only while it is read, and is deleted after the scan. Actua prepares a temporary compressed copy for the transaction form, which is removed when you leave the form unless you choose to keep it (see below). You can also scan a gallery photo or share a screenshot from another app using Android's temporary image access. Actua does not keep the recognized text.</li>
           <li>A payment screen's payer and payment method rows are used only to suggest the account on this transaction. Payment account mappings you add (Settings → Transactions → Receipt photos → Payment accounts) are kept only on this device, are not in backups and are never sent.</li>
           <li>Nothing is saved from a scan until you check the transaction and tap Save.</li>
           <li>The camera app (not Actua) takes the photo, so Actua does not ask for camera permission.</li>
           <li>Latin, Chinese, Japanese, Korean and Devanagari scripts are read. Receipts in Cyrillic, Arabic, Hebrew, Thai, Greek or Bangla may be read badly or not at all.</li>
           <li>Receipt scanning is in the Google Play version and in the GitHub Releases APK (<code>Actua-v&lt;version&gt;.apk</code>).</li>
         </ul>
+
+        <h3 id="optional-ai-receipt-scanning">Optional AI receipt scanning</h3>
+
+        <p>AI receipt scanning starts off. If you enable it, Actua asks before each upload and sends either a compressed receipt image or the OCR text, according to your settings, directly to the selected provider. Both may contain personal or payment information. If you decline or the provider cannot read the receipt, Actua uses on-device scanning.</p>
+
+        <p>You can use OpenAI, Anthropic, Gemini, or your own OpenAI-compatible endpoint. The provider's data handling and API charges apply. A local HTTP endpoint receives data without transport encryption. Actua does not include your budget's account list, category list or balances in the request. Testing the connection sends only a sample prompt.</p>
+
+        <p>Actua stores the configuration and API key on your device with Android Keystore encryption and leaves them out of backups and diagnostics. You can turn the feature off or remove the configuration in Manage → Transactions &amp; Accounts → Receipt photos → AI receipt scanning.</p>
 
         <h3 id="keeping-a-receipt-photo">Keeping a receipt photo</h3>
 
