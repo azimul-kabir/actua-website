@@ -165,6 +165,26 @@
 
         <p>Actua stores the configuration and API key on your device with Android Keystore encryption and leaves them out of backups and diagnostics. You can turn the feature off or remove the configuration in Manage → Transactions &amp; Accounts → Receipt photos → AI receipt scanning.</p>
 
+        <h3 id="optional-ai-transaction-drafting">Optional AI transaction drafting</h3>
+
+        <p>The Add Transaction editor can use the same optional AI provider to draft an expense or income from a description. Actua shows the destination and reference date before sending the text you entered and that date. Account and category lists stay on your device, where Actua matches any names the provider returns. The description stays in the open form on failure so you can retry or continue manually. Suggestions use the regular transaction editor and are saved only when you tap Save.</p>
+
+        <h3 id="optional-ai-spending-explanations">Optional AI spending explanations</h3>
+
+        <p>When the Spending report compares two actual periods, you can ask the optional AI provider to identify which category changes contributed most. Actua shows the destination and the exact aggregate amounts before you send. The provider receives the currency, the two spending totals, and up to eight category amount pairs and their changes, labelled with temporary numeric references. Category names, transaction details, and budget IDs stay on your device. Actua displays and links to the contributing transactions locally using the report's filters.</p>
+
+        <h3 id="optional-ai-category-suggestions">Optional AI category suggestions</h3>
+
+        <p>From the Uncategorized transaction list, select up to 20 eligible transactions and ask the configured AI provider for categories. The confirmation shows the destination, selected payee names and transaction directions, and the active budget's visible category names, group names and category types. These names can contain personal information. The request uses temporary numeric references. Amounts, dates, notes, account information and budget records stay on the device. Approve suggestions to save them through the regular transaction update flow. Transactions that have already been categorized stay as they are.</p>
+
+        <h3 id="optional-ai-transaction-filters">Optional AI transaction filters</h3>
+
+        <p>From the Transactions filters, you can describe a filter in your own words, such as &quot;restaurants over $50 last quarter&quot;. Each request starts when you press Send, after Actua shows the destination and the data to be sent: the text you typed, today's date, and the names of the budget's visible categories and accounts. These names and your text can contain personal information, so avoid typing amounts or names you don't want shared. Transactions, amounts, balances, notes and budget records stay on the device. Actua validates the response, matches names to your categories and accounts on the device, and shows the conditions for you to review before applying them. Nothing is saved to your budget.</p>
+
+        <h3 id="optional-ai-rule-drafts">Optional AI rule drafts</h3>
+
+        <p>From the Transactions selection menu, you can ask the configured provider to draft a rule from the selected transactions. Each request starts when you press Send, after Actua shows the destination and the data to be sent: the payee names of the selected transactions (up to 20 different payees) and the names of the budget's visible categories. These names can contain personal information. Amounts, notes, dates, other transactions and budget records stay on the device. Actua validates the response against the selected payees and your categories on the device and opens the standard rule editor for you to review, change and save. Nothing is saved to your budget until you save the rule.</p>
+
         <h3 id="keeping-a-receipt-photo">Keeping a receipt photo</h3>
 
         <p>After a scan you can turn on &quot;Keep the receipt photo&quot; before saving the transaction:</p>
