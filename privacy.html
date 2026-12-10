@@ -114,7 +114,7 @@
 
         <h2 id="settings-backup">Settings backup</h2>
 
-        <p>Backups → Settings backup saves this phone's Actua settings (display, home and tab layout, notification capture patterns and keywords, import rules, app lock choices and similar) to a file you choose. The file is encrypted on the phone with a password you enter, using the same client-side encryption as other backups, and Actua does not send it anywhere: you decide where to keep it. It does not contain your budget. Backup passwords, Google Drive and WebDAV sign-in, trusted certificates, the receipt photo folder permission, widgets and notification access are never included. If you turn on &quot;Include server login&quot;, the file also holds your server sign-in token, any custom headers and the budget encryption keys, only inside the encrypted file; anyone with the file and its password can use them, so keep it private.</p>
+        <p>Backups → Settings backup saves this phone's Actua settings (display, home and tab layout, notification capture patterns and keywords, import rules, app lock choices and similar) to a file you choose. The file is encrypted on the phone with a password you enter, using the same client-side encryption as other backups, and Actua does not send it anywhere: you decide where to keep it. It does not contain your budget. Backup passwords, Google Drive and WebDAV sign-in, trusted certificates, client certificates, the receipt photo folder permission, widgets and notification access are never included. If you turn on &quot;Include server login&quot;, the file also holds your server sign-in token, any custom headers and the budget encryption keys, only inside the encrypted file; anyone with the file and its password can use them, so keep it private.</p>
 
         <h2 id="backups-and-google-drive">Backups and Google Drive</h2>
 
@@ -163,7 +163,7 @@
 
         <p>You can use OpenAI, Anthropic, Gemini, or your own OpenAI-compatible endpoint. The provider's data handling and API charges apply. A local HTTP endpoint receives data without transport encryption. Actua does not include your budget's account list, category list or balances in the request. Testing the connection sends only a sample prompt.</p>
 
-        <p>Actua stores the configuration and API key on your device with Android Keystore encryption and leaves them out of backups and diagnostics. You can turn the feature off or remove the configuration in Manage → Transactions &amp; Accounts → Receipt photos → AI receipt scanning.</p>
+        <p>Actua stores the configuration and API key on your device with Android Keystore encryption and leaves them out of backups and diagnostics. You can turn the feature off or remove the configuration in Manage → AI receipt scanning.</p>
 
         <h3 id="optional-ai-transaction-drafting">Optional AI transaction drafting</h3>
 
