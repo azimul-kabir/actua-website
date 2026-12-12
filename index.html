@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf8f3">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf8f3">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#181222">
   <meta name="description" content="Actua is a native Android app for Actual Budget, built with Kotlin and Jetpack Compose. Free, open source, and privacy-focused.">
   <title>Actua · Actual Budget for Android</title>
   <link rel="canonical" href="https://actua.azimulkabir.com/">
@@ -21,7 +22,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="stylesheet" href="motion.css?v=2">
+  <link rel="stylesheet" href="motion.css?v=3">
   <script src="scripts/screenshot-links.js" defer></script>
   <script src="scripts/motion-showcase.js?v=1" defer></script>
 </head>
@@ -188,6 +189,7 @@
             <p class="eyebrow">On your phone</p>
             <h3>Start on your own.</h3>
             <p>Create a budget on your device or explore the built-in demo. Choose optional encrypted backups to Google Drive or a WebDAV server.</p>
+            <a class="setup-link" href="/setup.html#on-device">Set up on your phone →</a>
           </div>
         </article>
         <article class="mode-card mode-sync" data-reveal>
@@ -196,6 +198,7 @@
             <p class="eyebrow">With Actual Budget</p>
             <h3>Bring your budget.</h3>
             <p>Connect to your Actual Budget server, make changes offline, and sync them when you’re back online.</p>
+            <a class="setup-link" href="/setup.html#actual-server">Set up server sync →</a>
           </div>
         </article>
       </div>

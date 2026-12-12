@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf8f3">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#181222">
+  <meta name="description" content="Set up Actua on Android by creating a budget on your phone or connecting to an existing Actual Budget server.">
+  <title>Setup guide · Actua</title>
+  <link rel="canonical" href="https://actua.azimulkabir.com/setup">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="motion.css?v=3">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="/" aria-label="Actua home">
+        <img src="images/actua-icon.svg" alt="" width="38" height="38">
+        <span>actua</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="/#screenshots">App tour</a>
+          <a href="/changelog.html">Changelog</a>
+          <a href="/faq.html">Help</a>
+        </div>
+        <a class="button nav-download" href="/#download">Get Actua <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap document-page setup-page">
+    <header class="document-hero">
+      <h1>Set up Actua.</h1>
+      <p>Install Actua on Android, open the app, and follow the path for where you want your budget to live.</p>
+      <p class="document-links"><a href="/#download">Get Actua →</a></p>
+      <nav class="actions document-topics" aria-label="Setup paths">
+        <a class="button secondary" href="#on-device">Start on your phone ↓</a>
+        <a class="button secondary" href="#actual-server">Connect to an Actual server ↓</a>
+      </nav>
+    </header>
+
+    <section id="on-device" class="setup-path setup-local">
+      <div class="setup-copy">
+        <h2>Start a budget on your phone.</h2>
+        <p>Choose this path to keep your budget on your Android device and work offline.</p>
+        <ol class="setup-steps">
+          <li><strong>Choose Create local budget.</strong> You’ll find it on the <strong>No budget open</strong> screen.</li>
+          <li><strong>Name your budget.</strong> Enter a name in <strong>Budget name</strong> and tap <strong>Create</strong>. Actua opens your new budget.</li>
+          <li><strong>Make your first plan.</strong> Add an account in <strong>Accounts</strong>, then open <strong>Budget</strong> to assign money to categories.</li>
+        </ol>
+        <p class="setup-tip">Already have an Actual backup file? Choose <strong>Import budget archive (.zip)</strong> on the first screen to open it as a local budget.</p>
+      </div>
+      <figure class="setup-art" aria-hidden="true">
+        <div class="setup-display">
+          <span class="setup-screen-title">No budget open</span>
+          <span class="setup-control">Connect to Actual</span>
+          <span class="setup-control setup-selected">Create local budget</span>
+          <span class="setup-control">Import budget archive (.zip)</span>
+          <div class="setup-dialog">
+            <strong>Create local budget</strong>
+            <span class="setup-field"><small>Budget name</small>My budget</span>
+            <span class="setup-control setup-selected">Create</span>
+          </div>
+        </div>
+        <figcaption>Illustrated app controls</figcaption>
+      </figure>
+    </section>
+
+    <section id="actual-server" class="setup-path setup-server">
+      <div class="setup-copy">
+        <h2>Connect to an Actual Budget server.</h2>
+        <p>Have your server URL and the password or OpenID sign-in you already use for Actual Budget. Back up your existing budget before you connect.</p>
+        <ol class="setup-steps">
+          <li><strong>Open the connection screen.</strong> Tap <strong>Connect to Actual</strong> on the first screen, or go to <strong>Manage → Connection &amp; data</strong>.</li>
+          <li><strong>Sign in to your server.</strong> Enter the address under <strong>Server URL</strong>, then choose <strong>Connect with password</strong> or <strong>Sign in with OpenID</strong> if your server uses it.</li>
+          <li><strong>Download your budget.</strong> In <strong>Budgets</strong>, tap <strong>Download</strong> beside your budget or <strong>Open</strong> if it’s already on this device. If prompted, enter the budget’s encryption password.</li>
+        </ol>
+        <p class="setup-tip">Actua keeps a copy on your phone, so you can make changes offline and sync them when you reconnect.</p>
+      </div>
+      <figure class="setup-art" aria-hidden="true">
+        <div class="setup-display">
+          <span class="setup-screen-title">Connection &amp; data</span>
+          <span class="setup-field"><small>Server URL</small>https://actual.example.com</span>
+          <span class="setup-control setup-selected">Connect with password</span>
+          <span class="setup-control">Sign in with OpenID</span>
+          <div class="setup-dialog">
+            <strong>Budgets</strong>
+            <div class="setup-budget-row"><span>My budget</span><span class="setup-control setup-selected">Download</span></div>
+          </div>
+        </div>
+        <figcaption>Illustrated app controls</figcaption>
+      </figure>
+    </section>
+
+    <p class="document-links"><a href="/faq.html">Questions about sync, backups, or setup? Get help →</a></p>
+  </main>
+
+  <footer class="wrap">
+    <div class="footer-about">
+      <div class="footer-brand"><img src="images/actua-icon.svg" alt="" width="32" height="32"><strong>actua</strong></div>
+      <p>Actual Budget for Android.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="/changelog.html">Changelog</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/#supporters">Support development</a>
+      <a href="/contact.html">Contact</a>
+      <a href="/refund.html">Refund policy</a>
+      <a href="/privacy.html">Privacy policy</a>
+      <a href="/terms.html">Terms of service</a>
+    </nav>
+    <small>Actua is an independent open-source project and is not affiliated with Actual Budget.</small>
+  </footer>
+</body>
+</html>
