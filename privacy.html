@@ -48,7 +48,7 @@
           <div class="eyebrow">LEGAL &amp; PRIVACY</div>
           <h1>Privacy Policy</h1>
           <p class="legal-meta">
-            <span>Last updated: <time datetime="2026-12-04">4 December 2026</time></span><span class="legal-meta-separator" aria-hidden="true">·</span>
+            <span>Last updated: <time datetime="2026-12-13">13 December 2026</time></span><span class="legal-meta-separator" aria-hidden="true">·</span>
             <a href="https://github.com/azimul-kabir/actua/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">Source on GitHub ↗</a>
           </p>
         </header>
@@ -60,7 +60,7 @@
 
         <p>Actua connects directly to the Actual server <strong>you</strong> configure — your own self-hosted instance. Budget data (accounts, transactions, categories, budgets, rules, schedules and reports) is synchronized between that server and your device using Actual's end-to-end encrypted sync protocol, and a copy is kept in a local, on-device SQLite database so the app works offline.</p>
 
-        <p>Actua does not operate a server of its own, and your budget data is never sent to the developer or to any third party controlled by this project. The only network destination for your budget data is the Actual server you provide.</p>
+        <p>Actua does not operate a server of its own, and your budget data is never sent to the developer or to any third party controlled by this project. Your budget syncs only with the Actual server you provide. Budget data goes anywhere else only if you set up or choose it: the <a href="#optional-ai-features">optional AI features</a> send selected details to your AI provider, and Google Drive and WebDAV backups send encrypted copies to your own storage.</p>
 
         <h2 id="credentials-and-encryption-keys">Credentials and encryption keys</h2>
 
@@ -100,7 +100,7 @@
 
         <h2 id="local-network-access">Local network access</h2>
 
-        <p>On Android 17 and later, Actua asks for Nearby devices (local network) access when you connect to an Actual server, WebDAV server, or OpenAI-compatible receipt scanning endpoint on your local network.</p>
+        <p>On Android 17 and later, Actua asks for Nearby devices (local network) access when you connect to an Actual server, WebDAV server, or OpenAI-compatible AI endpoint on your local network.</p>
 
         <h2 id="no-analytics-ads-or-tracking">No analytics, ads or tracking</h2>
 
@@ -114,7 +114,7 @@
 
         <h2 id="settings-backup">Settings backup</h2>
 
-        <p>Backups → Settings backup saves this phone's Actua settings (display, home and tab layout, notification capture patterns and keywords, import rules, app lock choices and similar) to a file you choose. The file is encrypted on the phone with a password you enter, using the same client-side encryption as other backups, and Actua does not send it anywhere: you decide where to keep it. It does not contain your budget. Backup passwords, Google Drive and WebDAV sign-in, trusted certificates, client certificates, the receipt photo folder permission, widgets and notification access are never included. If you turn on &quot;Include server login&quot;, the file also holds your server sign-in token, any custom headers and the budget encryption keys, only inside the encrypted file; anyone with the file and its password can use them, so keep it private.</p>
+        <p>Backups → Settings backup saves this phone's Actua settings (display, home and tab layout, notification capture patterns and keywords, import rules, app lock choices and similar) to a file you choose. The file is encrypted on the phone with a password you enter, using the same client-side encryption as other backups, and Actua does not send it anywhere: you decide where to keep it. It does not contain your budget. Backup passwords, Google Drive and WebDAV sign-in, trusted certificates, client certificates, your AI provider settings and API key, the receipt photo folder permission, widgets and notification access are never included. If you turn on &quot;Include server login&quot;, the file also holds your server sign-in token, any custom headers and the budget encryption keys, only inside the encrypted file; anyone with the file and its password can use them, so keep it private.</p>
 
         <h2 id="backups-and-google-drive">Backups and Google Drive</h2>
 
@@ -157,46 +157,6 @@
           <li>Receipt scanning is in the Google Play version and in the GitHub Releases APK (<code>Actua-v&lt;version&gt;.apk</code>).</li>
         </ul>
 
-        <h3 id="optional-ai-receipt-scanning">Optional AI receipt scanning</h3>
-
-        <p>AI receipt scanning starts off. If you enable it, Actua asks before each upload and sends either a compressed receipt image or the OCR text, according to your settings, directly to the selected provider. Both may contain personal or payment information. If you decline or the provider cannot read the receipt, Actua uses on-device scanning.</p>
-
-        <p>You can use OpenAI, Anthropic, Gemini, OpenRouter, or your own OpenAI-compatible endpoint. The provider's data handling and API charges apply. OpenRouter forwards your request to the model provider you choose, so that provider's data handling and charges apply as well as OpenRouter's. A local HTTP endpoint receives data without transport encryption. Actua does not include your budget's account list, category list or balances in the request. Testing the connection sends only a sample prompt.</p>
-
-        <p>Actua stores the configuration and API key on your device with Android Keystore encryption and leaves them out of backups and diagnostics. You can turn the feature off or remove the configuration in Manage → AI assistant.</p>
-
-        <h3 id="optional-ai-statement-import">Optional AI statement import</h3>
-
-        <p><strong>Read with AI</strong> uses the same provider configuration as receipt scanning, set up in Manage → AI assistant. Before each statement upload, Actua shows the provider and endpoint, the number of pages or images, the data it will send, and an estimate when model pricing is available. After you approve, it sends one page per request, as either a compressed image or only the OCR text recognized on your device. The same confirmation applies to files shared from other apps. Page images and OCR text can contain balances, account numbers and other personal or financial information from the statement. The provider is asked to leave identifiers out of its response. Actua does not send your budget's account list, transaction history or rules with the request. Imported rows are saved only when you confirm them in the regular review screen.</p>
-
-        <h3 id="optional-ai-transaction-drafting">Optional AI transaction drafting</h3>
-
-        <p>The Add Transaction editor can use the same optional AI provider to draft an expense or income from a description. Actua shows the destination and reference date before sending the text you entered and that date. Account and category lists stay on your device, where Actua matches any names the provider returns. The description stays in the open form on failure so you can retry or continue manually. Suggestions use the regular transaction editor and are saved only when you tap Save.</p>
-
-        <h3 id="optional-ai-spending-explanations">Optional AI spending explanations</h3>
-
-        <p>When the Spending report compares two actual periods, you can ask the optional AI provider to identify which category changes contributed most. Actua shows the destination and the exact aggregate amounts before you send. The provider receives the currency, the two spending totals, and up to eight category amount pairs and their changes, labelled with temporary numeric references. Category names, transaction details, and budget IDs stay on your device. Actua displays and links to the contributing transactions locally using the report's filters.</p>
-
-        <h3 id="optional-ai-category-suggestions">Optional AI category suggestions</h3>
-
-        <p>From the Uncategorized transaction list, select up to 20 eligible transactions and ask the configured AI provider for categories. The confirmation shows the destination, selected payee names and transaction directions, and the active budget's visible category names, group names and category types. These names can contain personal information. The request uses temporary numeric references. Amounts, dates, notes, account information and budget records stay on the device. Approve suggestions to save them through the regular transaction update flow. Transactions that have already been categorized stay as they are.</p>
-
-        <h3 id="optional-ai-transaction-filters">Optional AI transaction filters</h3>
-
-        <p>From the filters on Transactions or in an account, you can describe a filter in your own words, such as &quot;restaurants over $50 last quarter&quot;. Each request starts when you press Send, after Actua shows the destination and the data to be sent: the text you typed, today's date, and the names of the budget's visible categories and accounts. In a single account, account names are not sent. These names and your text can contain personal information, so avoid typing amounts or names you don't want shared. Transactions, amounts, balances, notes and budget records stay on the device. Actua validates the response, matches names to your categories and accounts on the device, and shows the conditions for you to review before applying them. Nothing is saved to your budget.</p>
-
-        <h3 id="optional-ai-report-drafts">Optional AI report drafts</h3>
-
-        <p>From Reports, you can describe a custom report in your own words, such as &quot;monthly dining spending this year as a line chart&quot;. Each request starts when you press Send, after Actua shows the destination and the data to be sent: the text you typed, today's date, and the names of the budget's categories, category groups and accounts. Transactions, amounts, balances, notes and budget records stay on the device. Actua validates the response, matches names on the device and opens the draft in the report builder. Nothing is saved to your budget until you save the report there.</p>
-
-        <h3 id="optional-ai-rule-drafts">Optional AI rule drafts</h3>
-
-        <p>From the Transactions selection menu, you can ask the configured provider to draft a rule from the selected transactions. Each request starts when you press Send, after Actua shows the destination and the data to be sent: the payee names of the selected transactions (up to 20 different payees) and the names of the budget's visible categories. These names can contain personal information. Amounts, notes, dates, other transactions and budget records stay on the device. Actua validates the response against the selected payees and your categories on the device and opens the standard rule editor for you to review, change and save. Nothing is saved to your budget until you save the rule.</p>
-
-        <h3 id="optional-ai-payee-cleanup">Optional AI payee cleanup</h3>
-
-        <p>In Manage payees, you can select payees and ask the configured provider which of them look like the same merchant. Each request starts when you press Send, after Actua shows the destination and the data to be sent: the names of the selected payees (up to 20). These names can contain personal information. Transaction counts, amounts, notes, accounts, rules, other payees and transfer payees stay on the device. Actua validates the response against the selected payees on the device and shows each suggestion with the transactions and rules it would affect. Nothing changes until you apply a suggestion, and you can edit its name or dismiss it.</p>
-
         <h3 id="keeping-a-receipt-photo">Keeping a receipt photo</h3>
 
         <p>After a scan you can turn on &quot;Keep the receipt photo&quot; before saving the transaction:</p>
@@ -221,6 +181,56 @@
           <li>If the folder is gone, unmounted or no longer allowed, new photos are kept in private storage instead and Actua tells you; transactions always open.</li>
           <li>Photos enter encrypted WebDAV backups only, never Actual sync, local or Google Drive backups, or standard exports.</li>
         </ul>
+
+        <h2 id="optional-ai-features">Optional AI features</h2>
+
+        <p>Actua has no AI service of its own and includes no API key. These features stay off until you set up a provider in Manage → AI assistant with your own API key or your own server.</p>
+
+        <ul>
+          <li><strong>You start every request.</strong> Each feature first shows where the data goes and asks you to confirm. Nothing is sent in the background.</li>
+          <li><strong>Requests go straight from your phone to the provider you chose:</strong> OpenAI, Anthropic, Google (Gemini), OpenRouter or your own OpenAI-compatible endpoint. They do not pass through the Actua developer.</li>
+          <li><strong>The provider receives</strong> the data listed below for that feature, your API key and, as with any internet connection, your IP address. How it stores and uses that data, including whether it trains on it, is set by your agreement with the provider, so read its privacy policy. It may also charge you. OpenRouter forwards your request to the model provider you choose, whose data handling and charges apply as well as OpenRouter's.</li>
+          <li><strong>A custom endpoint over plain HTTP</strong> receives your data and key without transport encryption.</li>
+          <li><strong>Actua stores the settings and API key</strong> on your device with Android Keystore encryption and leaves them out of backups and diagnostics. <strong>Test connection</strong> sends only a sample prompt. You can turn AI off or remove the configuration in Manage → AI assistant.</li>
+        </ul>
+
+        <h3 id="optional-ai-receipt-scanning">Optional AI receipt scanning</h3>
+
+        <p>AI receipt scanning starts off. If you enable it, Actua asks before each upload and sends either a compressed receipt image or the OCR text, according to your settings, directly to the selected provider. Both may contain personal or payment information. If you decline or the provider cannot read the receipt, Actua uses on-device scanning.</p>
+
+        <p>Actua does not include your budget's account list, category list or balances in the request.</p>
+
+        <h3 id="optional-ai-statement-import">Optional AI statement import</h3>
+
+        <p><strong>Read with AI</strong> uses the same provider configuration as receipt scanning, set up in Manage → AI assistant. Before each statement upload, Actua shows the provider and endpoint, the number of pages or images, the data it will send, and an estimate when model pricing is available. After you approve, it sends one page per request, as either a compressed image or only the OCR text recognized on your device. The same confirmation applies to files shared from other apps. Page images and OCR text can contain balances, account numbers and other personal or financial information from the statement. The provider is asked to leave identifiers out of its response. Actua does not send your budget's account list, transaction history or rules with the request. Imported rows are saved only when you confirm them in the regular review screen.</p>
+
+        <h3 id="optional-ai-transaction-drafting">Optional AI transaction drafting</h3>
+
+        <p>The Add Transaction editor can use the same optional AI provider to draft an expense or income from a description. Actua shows the destination and reference date before sending the text you entered and that date. Account and category lists stay on your device, where Actua matches any names the provider returns. The description stays in the open form on failure so you can retry or continue manually. Suggestions use the regular transaction editor and are saved only when you tap Save.</p>
+
+        <h3 id="optional-ai-spending-explanations">Optional AI spending explanations</h3>
+
+        <p>When the Spending report compares two actual periods, you can ask the optional AI provider to identify which category changes contributed most. Actua shows the destination and the exact aggregate amounts before you send. The provider receives the currency, the two spending totals, and up to eight category amount pairs and their changes, labelled with temporary numeric references. Category names, transaction details, and budget IDs stay on your device. Actua displays and links to the contributing transactions locally using the report's filters.</p>
+
+        <h3 id="optional-ai-category-suggestions">Optional AI category suggestions</h3>
+
+        <p>From the Uncategorized transaction list, select up to 20 eligible transactions and ask the configured AI provider for categories. The confirmation shows the destination, selected payee names and transaction directions, and the active budget's visible category names, group names and category types. These names can contain personal information. The request uses temporary numeric references. Amounts, dates, notes, account information and budget records stay on the device. Approve suggestions to save them through the regular transaction update flow. Transactions that have already been categorized stay as they are.</p>
+
+        <h3 id="optional-ai-transaction-filters">Optional AI transaction filters</h3>
+
+        <p>From the filters on Transactions or in an account, you can describe a filter in your own words, such as &quot;restaurants over $50 last quarter&quot;. Each request starts when you press Send, after Actua shows the destination and the data to be sent: the text you typed, today's date, and the names of the budget's visible categories and open accounts. In a single account, account names are not sent. These names and your text can contain personal information, so avoid typing amounts or names you don't want shared. Transactions, amounts, balances, notes and budget records stay on the device. Actua validates the response, matches names to your categories and accounts on the device, and shows the conditions for you to review before applying them. Nothing is saved to your budget.</p>
+
+        <h3 id="optional-ai-report-drafts">Optional AI report drafts</h3>
+
+        <p>From Reports, you can describe a custom report in your own words, such as &quot;monthly dining spending this year as a line chart&quot;. Each request starts when you press Send, after Actua shows the destination and the data to be sent: the text you typed, today's date, and the names of the budget's visible categories and category groups and its open accounts. Transactions, amounts, balances, notes and budget records stay on the device. Actua validates the response, matches names on the device and opens the draft in the report builder. Nothing is saved to your budget until you save the report there.</p>
+
+        <h3 id="optional-ai-rule-drafts">Optional AI rule drafts</h3>
+
+        <p>From the Transactions selection menu, you can ask the configured provider to draft a rule from the selected transactions. Each request starts when you press Send, after Actua shows the destination and the data to be sent: the payee names of the selected transactions (up to 20 different payees) and the names of the budget's visible categories and their category groups. These names can contain personal information. Amounts, notes, dates, other transactions and budget records stay on the device. Actua validates the response against the selected payees and your categories on the device and opens the standard rule editor for you to review, change and save. Nothing is saved to your budget until you save the rule.</p>
+
+        <h3 id="optional-ai-payee-cleanup">Optional AI payee cleanup</h3>
+
+        <p>In Manage payees, you can select payees and ask the configured provider which of them look like the same merchant. Each request starts when you press Send, after Actua shows the destination and the data to be sent: the names of the selected payees (up to 20). These names can contain personal information. Transaction counts, amounts, notes, accounts, rules, other payees and transfer payees stay on the device. Actua validates the response against the selected payees on the device and shows each suggestion with the transactions and rules it would affect. Nothing changes until you apply a suggestion, and you can edit its name or dismiss it.</p>
 
         <h2 id="other-on-device-data">Other on-device data</h2>
 
