@@ -486,7 +486,6 @@ footer small { grid-column: 1 / -1; }
 @media (max-width: 365px) {
   .hero-actions .button { flex: 1 1 100%; }
   .feature-grid { grid-template-columns: 1fr; }
-  .tour-tabs button { padding-inline: 11px; }
   .tour-media { min-height: 260px; }
 }
 
@@ -745,5 +744,28 @@ footer small { grid-column: 1 / -1; }
   .install-qr figcaption { margin-top: 4px; }
 }
 @media (max-width: 600px) {
+  .document-topics { display: grid; gap: 8px; }
+  .document-topics .button {
+    min-height: 44px;
+    justify-content: space-between;
+    padding-inline: 14px;
+    border-radius: 12px;
+    text-align: left;
+  }
+  .tour-toolbar .tour-tabs {
+    display: grid;
+    flex-basis: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tour-tabs button { padding-inline: 10px; }
+  .tour-share { flex-basis: 100%; justify-content: flex-end; }
+  .tour-copy-link {
+    border-color: transparent;
+    padding-inline: 4px;
+    color: var(--plum);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .tour-share-status { order: -1; margin-inline-end: auto; }
   .budget-demo { grid-template-columns: 1fr; }
 }
