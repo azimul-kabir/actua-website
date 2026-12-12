@@ -14,7 +14,7 @@ This is a static website with no build step. It is deployed with Cloudflare Page
 - **Build output directory:** `/`
 - **Custom domain:** `actua.azimulkabir.com`
 
-Cloudflare Pages caches `style.css` for 4 hours, so `index.html` links it as `style.css?v=N`. Bump `N` whenever the stylesheet changes, otherwise returning visitors get new HTML with the old CSS.
+The homepage uses `motion.css` and `scripts/motion-showcase.js`. Bump the matching `?v=N` in `index.html` when changing either file so returning visitors get the updated assets. The support and legal pages use `style.css`.
 
 `404.html` is served for unknown paths, and `robots.txt` points search engines at `sitemap.xml`.
 
@@ -26,15 +26,25 @@ Cloudflare Pages caches `style.css` for 4 hours, so `index.html` links it as `st
 
 The **What's new** section and the release label in the hero are generated from the latest stable [Actua release](https://github.com/azimul-kabir/actua/releases). `scripts/update-whats-new.mjs` takes that release's Play Store notes (`fastlane/metadata/android/en-US/changelogs/<versionCode>.txt`), or the first bullets of its `CHANGELOG.md` section when there are none, and writes them between the `<!-- whats-new -->` and `<!-- release-pill -->` markers in `index.html`.
 
-The **Update What's new** workflow runs it every hour and commits any change, which Cloudflare Pages then deploys. Run it by hand from the Actions tab, or locally with `node scripts/update-whats-new.mjs`. To update straight after a release instead of within the hour, the Actua release workflow can send a `repository_dispatch` event of type `app-released` to this repository.
+The **Update release notes** workflow runs it every hour and commits any change, which Cloudflare Pages then deploys. Run it by hand from the Actions tab, or locally with `node scripts/update-whats-new.mjs` and `node scripts/update-changelog.mjs`. To update straight after a release instead of within the hour, the Actua release workflow can send a `repository_dispatch` event of type `app-released` to this repository.
+
+### Changelog and help
+
+`/changelog` is a searchable archive of every dated version in the app repository’s `CHANGELOG.md`, including prereleases. The **Update release notes** workflow refreshes the generated entries in `changelog.html`. To generate from a local copy, run `ACTUA_CHANGELOG_SOURCE=/path/to/CHANGELOG.md node scripts/update-changelog.mjs`.
+
+`/faq` contains setup, sync, backup, and support answers. The homepage’s `/#faq` link still takes visitors to the help section.
+
+### App tour
+
+The tour panels are visible in reading order without JavaScript. The script turns them into keyboard-accessible tabs, honors the device’s motion preference, and stores the visitor’s choice when they use the motion button.
 
 ### Promo video
 
-The "See it in motion" section plays `images/actua-promo.mp4` (1080p landscape H.264, 71 seconds, about 4 MB) with the poster `images/actua-promo-poster.jpg`. It is self-hosted, so the page loads no third-party player or tracking, and `preload="none"` means the video only downloads when a visitor presses play. To replace it, overwrite both files and keep their names; Cloudflare Pages allows files up to 25 MiB.
+The video demo plays `images/actua-promo.mp4` (1080p landscape H.264, 71 seconds, about 4 MB) with the poster `images/actua-promo-poster.jpg`. It is self-hosted, so the page loads no third-party player or tracking, and `preload="none"` means the video only downloads when a visitor presses play. To replace it, overwrite both files and keep their names; Cloudflare Pages allows files up to 25 MiB.
 
 ### Supporter extras
 
-The "Supporter extras" section (`#supporters`) describes the cosmetic perks of the Google Play version. Its four screenshots live in `images/screenshots/{light,dark}/` as `accent-colors.jpg`, `catppuccin.jpg`, `app-icon.jpg` and `widget-styles.jpg`; keep the copy in line with Manage → Appearance → Supporter extras in the app. It also covers the Catppuccin themes and the greeting; only the Catppuccin themes have a screenshot.
+The "Supporter extras" section (`#supporters`) describes the cosmetic perks of the Google Play version. Its screenshots live in `images/screenshots/{light,dark}/` as `accent-colors.jpg`, `custom-accent.jpg`, `catppuccin.jpg`, `app-icon.jpg` and `widget-styles.jpg`; keep the copy in line with Manage → Appearance → Supporter extras in the app. It also covers the Catppuccin themes and the greeting; only the Catppuccin themes have a screenshot.
 
 The production website is:
 
