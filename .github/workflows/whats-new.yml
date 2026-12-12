@@ -1,8 +1,8 @@
-name: Update What's new
+name: Update release notes
 
 # Checks every hour for a new stable Actua release and, when there is one,
 # rewrites the "What's new" section and hero label in index.html and commits
-# it. Cloudflare Pages deploys the commit like any other push to main.
+# it alongside the full release archive. Cloudflare Pages deploys the commit like any other push to main.
 # The actua repository can send a repository_dispatch event of type
 # "app-released" to update straight after a release.
 
@@ -36,15 +36,18 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/update-whats-new.mjs
 
+      - name: Refresh the changelog archive
+        if: ${{ !cancelled() }}
+        id: archive
+        run: node scripts/update-changelog.mjs
+
       - name: Commit and push
-        if: steps.update.outputs.changed == 'true'
-        env:
-          VERSION: ${{ steps.update.outputs.version }}
+        if: ${{ !cancelled() && (steps.update.outputs.changed == 'true' || steps.archive.outputs.changed == 'true') }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add index.html
-          git commit -m "Update What's new for Actua $VERSION"
+          git add index.html changelog.html
+          git commit -m "Refresh Actua release notes"
           # Another workflow can push to main between our pull and our push, which
           # makes the push fail with "cannot lock ref". Pull again and retry.
           for attempt in 1 2 3 4 5; do

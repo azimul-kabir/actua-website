@@ -26,7 +26,13 @@ The homepage uses `motion.css` and `scripts/motion-showcase.js`. Bump the matchi
 
 The **What's new** section and the release label in the hero are generated from the latest stable [Actua release](https://github.com/azimul-kabir/actua/releases). `scripts/update-whats-new.mjs` takes that release's Play Store notes (`fastlane/metadata/android/en-US/changelogs/<versionCode>.txt`), or the first bullets of its `CHANGELOG.md` section when there are none, and writes them between the `<!-- whats-new -->` and `<!-- release-pill -->` markers in `index.html`.
 
-The **Update What's new** workflow runs it every hour and commits any change, which Cloudflare Pages then deploys. Run it by hand from the Actions tab, or locally with `node scripts/update-whats-new.mjs`. To update straight after a release instead of within the hour, the Actua release workflow can send a `repository_dispatch` event of type `app-released` to this repository.
+The **Update release notes** workflow runs it every hour and commits any change, which Cloudflare Pages then deploys. Run it by hand from the Actions tab, or locally with `node scripts/update-whats-new.mjs` and `node scripts/update-changelog.mjs`. To update straight after a release instead of within the hour, the Actua release workflow can send a `repository_dispatch` event of type `app-released` to this repository.
+
+### Changelog and help
+
+`/changelog` is a searchable archive of every dated version in the app repository’s `CHANGELOG.md`, including prereleases. The **Update release notes** workflow refreshes the generated entries in `changelog.html`. To generate from a local copy, run `ACTUA_CHANGELOG_SOURCE=/path/to/CHANGELOG.md node scripts/update-changelog.mjs`.
+
+`/faq` contains setup, sync, backup, and support answers. The homepage’s `/#faq` link still takes visitors to the help section.
 
 ### App tour
 

@@ -21,7 +21,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="stylesheet" href="motion.css?v=1">
+  <link rel="stylesheet" href="motion.css?v=2">
   <script src="scripts/screenshot-links.js" defer></script>
   <script src="scripts/motion-showcase.js?v=1" defer></script>
 </head>
@@ -38,7 +38,8 @@
           <a href="#screenshots">App tour</a>
           <a href="#features">Features</a>
           <a href="#supporters">Support</a>
-          <a href="#faq">FAQ</a>
+          <a href="/changelog.html">Changelog</a>
+          <a href="/faq.html">FAQ</a>
         </div>
         <a class="button nav-download" href="#download">Get Actua <span aria-hidden="true">↗</span></a>
       </nav>
@@ -263,7 +264,7 @@
           <p>Released <time datetime="2026-12-07">7 December 2026</time>.</p>
           <p class="whats-new-links">
             <a href="https://github.com/azimul-kabir/actua/releases/tag/v3.1.0">Release notes →</a>
-            <a href="https://github.com/azimul-kabir/actua/blob/main/CHANGELOG.md">Full changelog →</a>
+            <a href="/changelog.html">Full changelog →</a>
           </p>
         </div>
         <ul>
@@ -338,23 +339,12 @@
       </div>
     </section>
 
-    <section id="faq" class="faq section wrap">
+    <section id="faq" class="section wrap faq-callout">
       <div class="section-heading" data-reveal>
-        <p class="eyebrow">FAQ</p>
-        <h2>Before you get started.</h2>
+        <h2>Need help with Actua?</h2>
+        <p>Find answers about setup, sync, backups, and getting support.</p>
       </div>
-      <details><summary>Is Actua free?</summary><p>Yes. Actua is free and open source under the GNU General Public License v3.0. You never need to pay or subscribe to use it. The Google Play build has an optional &ldquo;Support Actua&rdquo; purchase, once or as a monthly subscription you can cancel anytime in Google Play, if you want to chip in. Supporters also get cosmetic extras such as app icons, accent colors, Catppuccin themes and widget styles; budgeting always stays free.</p></details>
-      <details><summary>Is Actua the official Actual Budget app?</summary><p>No. Actua is an independent open-source project and is not affiliated with or endorsed by Actual Budget.</p></details>
-      <details><summary>What is Actual Budget?</summary><p>Actual Budget is a privacy-focused, local-first personal finance and budgeting application that you can self-host. Visit <a href="https://actualbudget.org/">actualbudget.org</a> to learn more.</p></details>
-      <details><summary>Do I need my own Actual Budget server?</summary><p>No. Actua supports standalone on-device budgets with zero server or Docker setup required. You get the full envelope budgeting engine, local recurring schedules, and standard Actual <code>.zip</code> archive import and export. You can also back up to Google Drive with client-side authenticated encryption, or connect to a self-hosted server anytime.</p></details>
-      <details><summary>Does Actua work offline?</summary><p>Yes. Standalone budgets operate 100% locally on your device without an internet connection. When connected to an Actual Budget server, Actua keeps an on-device copy for offline use and synchronizes changes with encrypted sync whenever you're back online.</p></details>
-      <details><summary>How do backups work?</summary><p>Actua keeps rolling automatic local backups on your device. For cloud safety, you can optionally enable Google Drive backups, or backups to a WebDAV server such as Nextcloud, ownCloud or a NAS, protected by client-side AES-256-GCM encryption with your own passphrase (PBKDF2). Because encryption happens entirely on your device before upload, the storage provider never sees your budget data.</p></details>
-      <details><summary>Is it safe to connect Actua to my budget?</summary><p>Actua can write changes to your synchronized Actual budget. We recommend backing up important budgets before connecting a new client, and reporting any unexpected sync behavior on GitHub.</p></details>
-      <details><summary>Does Actua collect my data or show ads?</summary><p>No. Actua has no analytics, ads, or third-party tracking. Standalone budgets stay on your device unless you choose to export or back them up. Actua syncs with the Actual server you configure and encrypts optional Google Drive and WebDAV backups on your device before upload. Credentials are stored in the Android Keystore. Receipt scanning in the Google Play and GitHub release builds processes photos on your device with Google ML Kit. ML Kit may send technical diagnostics to Google, while receipt and budget data stay out of those diagnostics. Read the full <a href="/privacy.html">privacy policy</a> for details.</p></details>
-      <details><summary>What Android version do I need?</summary><p>Actua requires Android 9 or newer. Dynamic Material You theming is available on Android 12+.</p></details>
-      <details><summary>Where can I report a problem or request a feature?</summary><p>Open an issue on <a href="https://github.com/azimul-kabir/actua/issues/new/choose">GitHub</a>, or join <a href="https://discord.gg/FhedEyP97f">Discord</a> to discuss it with the community.</p></details>
-      <details><summary>Can I install Actua from Google Play?</summary><p>Yes. <a href="https://play.google.com/store/apps/details?id=com.azimulkabir.actua">Actua is on Google Play</a> for everyone, with automatic updates. You can also download the same build as an APK from GitHub Releases, or use Obtainium.</p></details>
-      <details><summary>Who builds Actua?</summary><p>Actua is built and maintained by <a href="https://github.com/azimul-kabir">Azimul Kabir Apu</a> with feedback from the community, and was originally based on and informed by <a href="https://github.com/MattFaz/actuali">Actuali</a>, the open-source iOS client by Matt Farrell.</p></details>
+      <a class="button secondary" href="/faq.html">FAQ and help <span aria-hidden="true">→</span></a>
     </section>
   </main>
 
@@ -388,6 +378,8 @@
         <svg class="icon-svg" viewBox="0 0 30 32" width="14" height="15" fill="currentColor" aria-hidden="true"><path d="m1.138 30.423 13.8-29.309a.32.32 0 0 1 .289-.184h.605a.32.32 0 0 1 .287.18l8.903 18.29 2.791-1.074a.32.32 0 0 1 .414.184l.742 1.932a.32.32 0 0 1-.183.413l-2.574.99 3.175 6.524a.32.32 0 0 1-.147.428l-1.861.905a.32.32 0 0 1-.428-.147l-3.277-6.733-21.98 8.453a.32.32 0 0 1-.415-.189l-.152-.418a.32.32 0 0 1 .01-.245M15.56 6.152 5.85 26.774l16.634-6.398z"/><path d="m21.777 14.568.932 2.544-21.203 7.775a.32.32 0 0 1-.41-.19l-.713-1.944a.32.32 0 0 1 .19-.41z"/></svg>
         Actual Budget
       </a>
+      <a href="/changelog.html">Changelog</a>
+      <a href="/faq.html">FAQ</a>
       <a href="/#supporters">Support Actua</a>
       <a href="/refund">Refund Policy</a>
       <a href="/contact">Contact</a>

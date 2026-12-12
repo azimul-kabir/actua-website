@@ -100,7 +100,6 @@ function renderPill(version) {
 
 function renderSection({ tag, version, date, items }) {
   const releaseUrl = `https://github.com/${APP_REPO}/releases/tag/${encodeURIComponent(tag)}`;
-  const changelogUrl = `https://github.com/${APP_REPO}/blob/main/CHANGELOG.md`;
   const lis = items.map((item) => `          <li>${inline(item)}</li>`).join('\n');
   return `<section id="whats-new" class="section whats-new">
       <div class="whats-new-card">
@@ -110,7 +109,7 @@ function renderSection({ tag, version, date, items }) {
           <p>Released <time datetime="${date}">${formatDate(date)}</time>.</p>
           <p class="whats-new-links">
             <a href="${releaseUrl}">Release notes →</a>
-            <a href="${changelogUrl}">Full changelog →</a>
+            <a href="/changelog.html">Full changelog →</a>
           </p>
         </div>
         <ul>
