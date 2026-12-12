@@ -22,7 +22,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="stylesheet" href="motion.css?v=5">
+  <link rel="stylesheet" href="motion.css?v=6">
   <script src="scripts/screenshot-links.js" defer></script>
   <script src="scripts/motion-showcase.js?v=2" defer></script>
 </head>
@@ -324,39 +324,45 @@
     </section>
     <!-- whats-new:end -->
 
-    <section id="supporters" class="section wrap supporters">
-      <div class="section-heading" data-reveal>
-        <p class="eyebrow">Support development</p>
-        <h2>Put your own spin on it.</h2>
-        <p>Support Actua on Google Play to unlock cosmetic extras. Find them under Manage → Appearance → Supporter extras.</p>
+    <section id="supporters" class="section wrap supporters" aria-labelledby="supporters-title">
+      <div class="supporter-card" data-reveal>
+        <div class="supporter-copy">
+          <p class="eyebrow">Support development</p>
+          <h2 id="supporters-title">Make Actua yours.</h2>
+          <p>Help keep Actua free and open source. The optional supporter purchase unlocks cosmetic extras, including custom accents, themes, app icons, and widget styles.</p>
+          <div class="actions">
+            <a class="button primary" href="https://play.google.com/store/apps/details?id=com.azimulkabir.actua">Get Actua on Google Play <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="supporter-path">Find the extras in Actua under <strong>Manage → Appearance → Supporter extras</strong>.</p>
+        </div>
+        <div class="supporter-art">
+          <img src="images/actua-supporter-art.jpg" alt="" width="1240" height="930" loading="lazy" decoding="async">
+        </div>
       </div>
-      <div class="screenshot-grid perk-shots">
-        <a href="images/screenshots/light/accent-colors.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/accent-colors.jpg"><img src="images/screenshots/light/accent-colors.jpg" alt="Actua accent color picker with Violet, Teal, Amber, Rose, Forest, Ocean, Mono and Custom" width="670" height="1489" loading="lazy"></picture><span>Accent colors</span></a>
-        <a href="images/screenshots/light/custom-accent.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/custom-accent.jpg"><img src="images/screenshots/light/custom-accent.jpg" alt="Actua custom accent color picker with hex, hue, saturation and brightness controls" width="670" height="1489" loading="lazy"></picture><span>Custom accent</span></a>
-        <a href="images/screenshots/light/catppuccin.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/catppuccin.jpg"><img src="images/screenshots/light/catppuccin.jpg" alt="Actua Catppuccin theme picker with the Latte, Frappé, Macchiato and Mocha flavors and 14 accents" width="670" height="1489" loading="lazy"></picture><span>Catppuccin themes</span></a>
-        <a href="images/screenshots/light/app-icon.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/app-icon.jpg"><img src="images/screenshots/light/app-icon.jpg" alt="Actua app icon picker with the Actua 3.0 icon in Default, Dark, Mono, Light and more colors" width="670" height="1489" loading="lazy"></picture><span>App icons</span></a>
-        <a href="images/screenshots/light/widget-styles.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/widget-styles.jpg"><img src="images/screenshots/light/widget-styles.jpg" alt="Actua widget style picker with eight styles, plus corner radius and background opacity" width="670" height="1489" loading="lazy"></picture><span>Widget styles</span></a>
-      </div>
+      <details class="screenshot-gallery">
+        <summary>Browse supporter screenshots</summary>
+        <div class="screenshot-grid perk-shots">
+          <a href="images/screenshots/light/accent-colors.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/accent-colors.jpg"><img src="images/screenshots/light/accent-colors.jpg" alt="Actua accent color picker with Violet, Teal, Amber, Rose, Forest, Ocean, Mono and Custom" width="670" height="1489" loading="lazy"></picture><span>Accent colors</span></a>
+          <a href="images/screenshots/light/custom-accent.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/custom-accent.jpg"><img src="images/screenshots/light/custom-accent.jpg" alt="Actua custom accent color picker with hex, hue, saturation and brightness controls" width="670" height="1489" loading="lazy"></picture><span>Custom accent</span></a>
+          <a href="images/screenshots/light/catppuccin.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/catppuccin.jpg"><img src="images/screenshots/light/catppuccin.jpg" alt="Actua Catppuccin theme picker with the Latte, Frappé, Macchiato and Mocha flavors and 14 accents" width="670" height="1489" loading="lazy"></picture><span>Catppuccin themes</span></a>
+          <a href="images/screenshots/light/app-icon.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/app-icon.jpg"><img src="images/screenshots/light/app-icon.jpg" alt="Actua app icon picker with the Actua 3.0 icon in Default, Dark, Mono, Light and more colors" width="670" height="1489" loading="lazy"></picture><span>App icons</span></a>
+          <a href="images/screenshots/light/widget-styles.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/widget-styles.jpg"><img src="images/screenshots/light/widget-styles.jpg" alt="Actua widget style picker with eight styles, plus corner radius and background opacity" width="670" height="1489" loading="lazy"></picture><span>Widget styles</span></a>
+        </div>
+      </details>
       <details class="more">
         <summary>See all supporter extras</summary>
-      <div class="feature-grid">
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><path d="m9 15 3-6 3 6"/></svg></div><h3>App icons</h3><p>The Actua 3.0 icon in thirteen more colors for your home screen and app drawer, each also in the Classic design. The plain Classic icon is free.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="8" cy="10.5" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10.5" r="1"/></svg></div><h3>Accent colors</h3><p>Teal, Amber, Rose, Forest, Ocean and Mono recolor every screen to match, or pick any color of your own. Violet and Material You stay free for everyone.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="8" cy="10.5" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10.5" r="1"/></svg></div><h3>Catppuccin themes</h3><p>Latte for light mode and Frappé, Macchiato or Mocha for dark, with your pick of 14 accents. Based on the Catppuccin palette.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/></svg></div><h3>Widget styles</h3><p>Restyle home-screen widgets in eight looks, from Translucent and Solid to Gradient accent, Outline and Midnight, and set the corner radius and background opacity for all widgets or one at a time.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><circle cx="17.5" cy="6.5" r="3.5"/><path d="M6.5 14 10 20H3z"/><path d="m14 14 7 7M21 14l-7 7"/></svg></div><h3>Lucide icon pack</h3><p>About 240 line icons for your categories and accounts, tinted to match your theme, next to the free emoji.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg></div><h3>Celebrations</h3><p>A short confetti burst when Ready to budget reaches zero or you finish a reconciliation.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg></div><h3>A friendly greeting</h3><p>A hello with a few counts, like transactions to categorize and bills due this week, once a day on your start page, on Home and on Support Actua. Never any amounts.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></div><h3>Supporter badge</h3><p>A permanent badge, once or monthly. Pay what you like: every price gives the same badge.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></div><h3>Everything else stays free</h3><p>Budgeting, sync, backups and every other feature are free and open source. Supporter extras are purely cosmetic.</p></article>
-      </div>
+        <div class="feature-grid">
+          <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><path d="m9 15 3-6 3 6"/></svg></div><h3>App icons</h3><p>The Actua 3.0 icon in thirteen more colors for your home screen and app drawer, each also in the Classic design. The plain Classic icon is free.</p></article>
+          <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="8" cy="10.5" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10.5" r="1"/></svg></div><h3>Accent colors</h3><p>Teal, Amber, Rose, Forest, Ocean and Mono recolor every screen to match, or pick any color of your own. Violet and Material You stay free for everyone.</p></article>
+          <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="8" cy="10.5" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10.5" r="1"/></svg></div><h3>Catppuccin themes</h3><p>Latte for light mode and Frappé, Macchiato or Mocha for dark, with your pick of 14 accents. Based on the Catppuccin palette.</p></article>
+          <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/></svg></div><h3>Widget styles</h3><p>Restyle home-screen widgets in eight looks, from Translucent and Solid to Gradient accent, Outline and Midnight, and set the corner radius and background opacity for all widgets or one at a time.</p></article>
+          <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><circle cx="17.5" cy="6.5" r="3.5"/><path d="M6.5 14 10 20H3z"/><path d="m14 14 7 7M21 14l-7 7"/></svg></div><h3>Lucide icon pack</h3><p>About 240 line icons for your categories and accounts, tinted to match your theme, next to the free emoji.</p></article>
+          <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg></div><h3>Celebrations</h3><p>A short confetti burst when Ready to budget reaches zero or you finish a reconciliation.</p></article>
+          <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg></div><h3>A friendly greeting</h3><p>A hello with a few counts, like transactions to categorize and bills due this week, once a day on your start page, on Home and on Support Actua. Never any amounts.</p></article>
+          <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></div><h3>Supporter badge</h3><p>A permanent badge, once or monthly. Pay what you like: every price gives the same badge.</p></article>
+          <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></div><h3>Everything else stays free</h3><p>Budgeting, sync, backups and every other feature are free and open source. Supporter extras are purely cosmetic.</p></article>
+        </div>
       </details>
-      <div class="actions perk-actions">
-        <a class="button primary" href="https://play.google.com/store/apps/details?id=com.azimulkabir.actua">
-          <svg class="icon-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19a1 1 0 0 0 1.5.87l16-9.5a1 1 0 0 0 0-1.74l-16-9.5A1 1 0 0 0 4 2.5z"/></svg>
-          Support Actua on Google Play
-        </a>
-      </div>
     </section>
 
     <section id="community" class="section wrap community">
