@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#4B18D1">
+  <meta name="theme-color" content="#151023">
   <meta name="description" content="Actua is a native Android app for Actual Budget, built with Kotlin and Jetpack Compose. Free, open source, and privacy-focused.">
   <title>Actua · Actual Budget for Android</title>
   <link rel="canonical" href="https://actua.azimulkabir.com/">
@@ -21,129 +21,125 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="landing.css?v=1">
   <script src="scripts/screenshot-links.js" defer></script>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="Actua home">
-      <img class="brand-mark" src="images/actua-icon.svg" alt="" width="38" height="38">
-      <span>actua</span>
-    </a>
-    <nav>
-      <a href="#features">Features</a>
-      <a href="#screenshots">Screenshots</a>
-      <a href="/#supporters">Support Actua</a>
-      <a class="nav-keep" href="#download">Get the app</a>
-      <a href="#community">Community</a>
-      <a href="#faq">FAQ</a>
-      <a class="nav-button" href="https://github.com/azimul-kabir/actua">
-        <svg class="icon-svg" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-        GitHub
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Actua home">
+        <img src="images/actua-icon.svg" alt="" width="38" height="38">
+        <span>actua</span>
       </a>
-    </nav>
+      <nav aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#screenshots">App tour</a>
+          <a href="#community">Community</a>
+          <a href="#faq">FAQ</a>
+          <a href="#supporters">Support</a>
+        </div>
+        <a class="button header-button" href="#download">Get Actua <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section class="hero">
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
       <div class="hero-copy">
         <!-- release-pill:start -->
         <a class="release-pill" href="#whats-new"><span>New</span>Actua 3.1.0 is out →</a>
         <!-- release-pill:end -->
-        <div class="eyebrow">FREE AND OPEN SOURCE</div>
-        <h1>Actual Budget,<br><span>made for Android.</span></h1>
-        <p class="hero-text">Start a budget on your phone or sync with your existing <strong>Actual Budget</strong> server. Explore the built-in demo budget with no server setup.</p>
+        <h1 id="hero-title">Actual Budget<br>in your <em>pocket.</em></h1>
+        <p class="hero-text">A native Android app for Actual Budget. Start a budget on your phone or sync with your existing server.</p>
         <div class="actions">
           <a class="button primary" href="https://play.google.com/store/apps/details?id=com.azimulkabir.actua">
-            <svg class="icon-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19a1 1 0 0 0 1.5.87l16-9.5a1 1 0 0 0 0-1.74l-16-9.5A1 1 0 0 0 4 2.5z"/></svg>
-            Get it on Google Play
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19a1 1 0 0 0 1.5.87l16-9.5a1 1 0 0 0 0-1.74l-16-9.5A1 1 0 0 0 4 2.5z"/></svg>
+            Google Play
           </a>
-          <a class="button secondary" href="https://github.com/azimul-kabir/actua/releases/latest">
-            <svg class="icon-svg" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-            GitHub Releases
-          </a>
+          <a class="button secondary" href="https://github.com/azimul-kabir/actua/releases/latest">Download APK <span aria-hidden="true">↗</span></a>
         </div>
-        <p class="fine-print">Android 9+ · GPLv3 licensed</p>
+        <p class="fine-print">Free and open source · Android 9+</p>
       </div>
-      <div class="hero-visual" aria-label="Actua app screenshots">
-        <div class="phone phone-back"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/accounts.jpg"><img src="images/screenshots/light/accounts.jpg" alt="Actua accounts screen" width="670" height="1489"></picture></div>
-        <div class="phone phone-front"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/budget.jpg"><img src="images/screenshots/light/budget.jpg" alt="Actua budget plan view with Ready to Budget, category targets and progress" width="670" height="1489" fetchpriority="high"></picture></div>
+      <div class="hero-art">
+        <span class="orbit" aria-hidden="true"></span>
+        <span class="art-glint" aria-hidden="true">✦</span>
+        <div class="device hero-device hero-device-back"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/reports.jpg"><img src="images/screenshots/light/reports.jpg" alt="Actua spending report with a breakdown by category" width="670" height="1489" loading="eager"></picture></div>
+        <div class="device hero-device hero-device-front"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/budget.jpg"><img src="images/screenshots/light/budget.jpg" alt="Actua budget plan showing money available to budget and category balances" width="670" height="1489" fetchpriority="high"></picture></div>
+        <a class="art-link" href="#screenshots">Explore the app <span aria-hidden="true">↓</span></a>
       </div>
     </section>
 
-    <section class="trust-strip">
-      <span>BUILT FOR ACTUAL BUDGET USERS</span>
-      <span>•</span>
-      <span>NATIVE ANDROID</span>
-      <span>•</span>
-      <span>STANDALONE & SERVER SYNC</span>
-      <span>•</span>
-      <span>OPEN SOURCE</span>
-    </section>
-
-    <section id="video" class="section video-section">
-      <div class="section-heading">
-        <div class="eyebrow">SEE IT IN MOTION</div>
-        <h2>Actua in 70 seconds.</h2>
-        <p>Plan and table budgets, accounts and loans, credit cards, reports and home-screen widgets, recorded on a demo budget.</p>
-      </div>
-      <figure class="video-frame">
-        <video controls preload="none" playsinline poster="images/actua-promo-poster.jpg" width="1920" height="1080" aria-label="Actua promo video: budget plan and table views, accounts and loans, the payoff planner, credit cards, reports and widgets">
-          <source src="images/actua-promo.mp4" type="video/mp4">
-          <p>Your browser can't play this video. <a href="images/actua-promo.mp4">Download the MP4</a>.</p>
-        </video>
-      </figure>
-    </section>
+    <ul class="highlights container" aria-label="Actua at a glance">
+      <li><span aria-hidden="true">◈</span> Native Android</li>
+      <li><span aria-hidden="true">◎</span> Works offline</li>
+      <li><span aria-hidden="true">↔</span> Actual server sync</li>
+      <li><span aria-hidden="true">⌘</span> GPLv3 open source</li>
+    </ul>
 
     <section id="features" class="section">
       <div class="section-heading">
-        <div class="eyebrow">WHY ACTUA</div>
-        <h2>A focused Android experience.</h2>
-        <p>Use standalone on-device budgets or connect to your Actual server, wherever you are.</p>
+        <p class="eyebrow">Everyday budgeting</p>
+        <h2>From payday to the next bill.</h2>
       </div>
+      <div class="workflow">
+        <article class="workflow-card workflow-plan">
+          <div class="workflow-text">
+            <h3>Give your money a plan.</h3>
+            <p>Set category targets, move money as plans change, and see how much you have left to spend.</p>
+          </div>
+          <div class="workflow-device device"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/budget-table.jpg"><img src="images/screenshots/light/budget-table.jpg" alt="Actua budget table with budgeted, spent and remaining amounts" width="670" height="1489" loading="lazy"></picture></div>
+        </article>
+        <article class="workflow-card workflow-track">
+          <div class="workflow-text">
+            <h3>Log spending as it happens.</h3>
+            <p>Add a transaction in seconds, split a purchase across categories, or scan a receipt to fill in the details.</p>
+          </div>
+          <div class="workflow-device device"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/add-transaction.jpg"><img src="images/screenshots/light/add-transaction.jpg" alt="Actua transaction form with amount keypad" width="670" height="1489" loading="lazy"></picture></div>
+        </article>
+        <article class="workflow-card workflow-bills">
+          <div class="workflow-text">
+            <h3>See what’s coming up.</h3>
+            <p>Track upcoming bills, credit card cycles, and loan payments in the same app as your budget.</p>
+          </div>
+          <div class="workflow-device device"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/bills-calendar.jpg"><img src="images/screenshots/light/bills-calendar.jpg" alt="Actua calendar with upcoming bills" width="670" height="1489" loading="lazy"></picture></div>
+        </article>
+      </div>
+      <div class="setup-grid">
+        <article>
+          <p class="eyebrow">Standalone</p>
+          <h3>Start on your phone.</h3>
+          <p>Create a budget that lives on your device, or learn with the built-in demo budget. Optional Google Drive and WebDAV backups are encrypted on your device.</p>
+        </article>
+        <article>
+          <p class="eyebrow">Server sync</p>
+          <h3>Bring your Actual budget.</h3>
+          <p>Connect to your self-hosted Actual Budget server. Actua keeps an on-device copy so you can make changes offline and sync them when you reconnect.</p>
+        </article>
+      </div>
+      <details class="expanded-content">
+        <summary>See all features</summary>
       <div class="feature-grid">
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h3>Native & smooth</h3><p>Built with Kotlin and Jetpack Compose, with a Material You interface, a Card or Flat layout and optional dynamic color on Android 12+.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></div><h3>Home dashboard &amp; widgets</h3><p>An at-a-glance overview of ready-to-budget, favorites, upcoming bills, top spending, spending pace and recent activity, plus home-screen widgets for your budget, accounts, schedules and spending.</p></article>
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h3>Native & smooth</h3><p>Built with Kotlin and Jetpack Compose, with Material You, a Card or Flat layout and optional dynamic color on Android 12+. Customize the bottom tabs, use emoji for categories and accounts, and protect access with your device PIN or biometrics.</p></article>
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></div><h3>Home dashboard &amp; widgets</h3><p>An at-a-glance overview of ready-to-budget, favorites, upcoming bills, top spending, spending pace and recent activity, plus home-screen widgets for your budget, accounts, schedules and spending. Use favorites and colored tags to keep the details you need close.</p></article>
         <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M3 21v-5h5"/></svg></div><h3>Server sync & bank sync</h3><p>Connect to self-hosted Actual Budget servers with password or OpenID/OIDC login, encrypted offline sync, and bank sync through SimpleFIN, GoCardless, Pluggy.ai, Akahu and Enable Banking.</p></article>
         <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h13"/><path d="m16 3 4 4-4 4"/><path d="M17 17H4"/><path d="m8 13-4 4 4 4"/></svg></div><h3>Transactions & reconciliation</h3><p>Add, edit, search, split, transfer, and reconcile transactions right from your phone. Save filters by date range, category and account, add optional swipe actions, and undo deletes. Divide splits evenly or by percentage, enter foreign amounts at your own rate on the calculator-style keypad, and scan a receipt or share a payment screenshot to fill in the details.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg></div><h3>Bills, cards &amp; loans</h3><p>Scheduled transactions, a bills calendar and payment reminders, credit cards with billing cycles, and loan accounts with a payoff planner that compares what-if payments.</p></article>
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg></div><h3>Bills, cards &amp; loans</h3><p>Schedule transactions and payment reminders, track credit card billing cycles, and compare extra loan payments with the payoff planner. Group and reorder accounts to match how you manage them.</p></article>
         <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.2 15.9A10 10 0 1 1 8 2.8"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg></div><h3>Reports & dashboards</h3><p>Actual's dashboard and saved custom reports, plus a custom report builder, with donut and per-interval charts, filtering, month and year navigation, and drill-down to transactions.</p></article>
         <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16"/><path d="M7 12h10"/><path d="M10 18h4"/></svg></div><h3>Rules & automation</h3><p>Automatic categorization with Actual's rules engine, bulk &ldquo;Apply rule now&rdquo;, plus CSV, XLSX, PDF, OFX/QFX/QIF, CAMT.053, SMS, notification, and Tasker imports.</p></article>
         <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/><path d="M12 12v6"/><path d="m15 15-3-3-3 3"/></svg></div><h3>Standalone & backups</h3><p>Full envelope budgeting on-device without a server. Run schedules locally, import/export Actual archives, and back up to Google Drive or a WebDAV server such as Nextcloud with client-side encryption. A password-protected settings backup moves your setup to a new phone.</p></article>
         <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></div><h3>Open source</h3><p>Actua is community-driven. Inspect the code, report issues, suggest ideas, or share feedback on GitHub.</p></article>
       </div>
+      </details>
     </section>
 
-    <section class="showcase">
-      <div>
-        <div class="eyebrow">DESIGNED FOR DAILY USE</div>
-        <h2>Your budget should feel at home on Android.</h2>
-        <p>Actua brings the familiar ideas of Actual Budget into an interface designed around touch, Material You, and Android conventions.</p>
-        <ul>
-          <li>Standalone on-device budgets with zero server setup</li>
-          <li>Client-side encrypted Google Drive and WebDAV backup & restore</li>
-          <li>Scan a receipt to prefill a new transaction or attach it to an existing one (Google Play and the GitHub APK)</li>
-          <li>Optional app lock with biometrics or your device PIN</li>
-          <li>Available in English, French, German, Italian, Japanese, Russian, Simplified Chinese, Brazilian Portuguese and Spanish</li>
-          <li>Customizable bottom tabs, a collapsible home dashboard, and home-screen widgets</li>
-          <li>Card or Flat layout, chosen under Manage &rarr; Appearance</li>
-          <li>A password-protected settings backup for moving to a new phone</li>
-          <li>Emoji icons for your categories and accounts</li>
-          <li>Credit cards with billing cycles, and loans with a payoff planner and what-ifs</li>
-          <li>Collapsible account groups you can create, reorder, and assign</li>
-          <li>App-wide favorites, colored tags, and automatic local backups</li>
-        </ul>
-      </div>
-      <div class="showcase-visual">
-        <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/budget-table.jpg"><img src="images/screenshots/light/budget-table.jpg" alt="Actua budget table view with budgeted, spent and balance columns" width="670" height="1489" loading="lazy"></picture></div>
-      </div>
-    </section>
 
     <section id="screenshots" class="section screenshots">
       <div class="section-heading">
-        <div class="eyebrow">SEE IT IN ACTION</div>
-        <h2>A closer look at Actua.</h2>
-        <p>Real screenshots from Actua's demo budget, shown in light or dark to match your device.</p>
+        <div class="eyebrow">Product tour</div>
+        <h2>See the real app.</h2>
+        <p>Explore screens from the built-in demo budget. Open any screenshot for a closer look.</p>
       </div>
       <div class="screenshot-grid">
         <a href="images/screenshots/light/budget.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/budget.jpg"><img src="images/screenshots/light/budget.jpg" alt="Actua budget plan view with category targets and progress" width="670" height="1489" loading="lazy"></picture><span>Budget</span></a>
@@ -174,35 +170,42 @@
       </details>
     </section>
 
-    <section id="supporters" class="section supporters">
+    <section id="video" class="section video-section">
       <div class="section-heading">
-        <div class="eyebrow">SUPPORTER EXTRAS</div>
-        <h2>Make Actua yours.</h2>
-        <p>Budgeting always stays free. Supporters of the Google Play version unlock cosmetic extras under Manage &rarr; Appearance &rarr; Supporter extras.</p>
+        <div class="eyebrow">App demo</div>
+        <h2>Watch Actua in action.</h2>
+        <p>Plan and table budgets, accounts and loans, credit cards, reports and home-screen widgets, recorded on a demo budget.</p>
       </div>
-      <div class="screenshot-grid perk-shots">
-        <a href="images/screenshots/light/accent-colors.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/accent-colors.jpg"><img src="images/screenshots/light/accent-colors.jpg" alt="Actua accent color picker with Violet, Teal, Amber, Rose, Forest, Ocean, Mono and Custom" width="670" height="1489" loading="lazy"></picture><span>Accent colors</span></a>
-        <a href="images/screenshots/light/custom-accent.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/custom-accent.jpg"><img src="images/screenshots/light/custom-accent.jpg" alt="Actua custom accent color picker with hex, hue, saturation and brightness controls" width="670" height="1489" loading="lazy"></picture><span>Custom accent</span></a>
-        <a href="images/screenshots/light/catppuccin.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/catppuccin.jpg"><img src="images/screenshots/light/catppuccin.jpg" alt="Actua Catppuccin theme picker with the Latte, Frappé, Macchiato and Mocha flavors and 14 accents" width="670" height="1489" loading="lazy"></picture><span>Catppuccin themes</span></a>
-        <a href="images/screenshots/light/app-icon.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/app-icon.jpg"><img src="images/screenshots/light/app-icon.jpg" alt="Actua app icon picker with the Actua 3.0 icon in Default, Dark, Mono, Light and more colors" width="670" height="1489" loading="lazy"></picture><span>App icons</span></a>
-        <a href="images/screenshots/light/widget-styles.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/widget-styles.jpg"><img src="images/screenshots/light/widget-styles.jpg" alt="Actua widget style picker with eight styles, plus corner radius and background opacity" width="670" height="1489" loading="lazy"></picture><span>Widget styles</span></a>
-      </div>
-      <div class="feature-grid">
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><path d="m9 15 3-6 3 6"/></svg></div><h3>App icons</h3><p>The Actua 3.0 icon in thirteen more colors for your home screen and app drawer, each also in the Classic design. The plain Classic icon is free.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="8" cy="10.5" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10.5" r="1"/></svg></div><h3>Accent colors</h3><p>Teal, Amber, Rose, Forest, Ocean and Mono recolor every screen to match, or pick any color of your own. Violet and Material You stay free for everyone.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="8" cy="10.5" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10.5" r="1"/></svg></div><h3>Catppuccin themes</h3><p>Latte for light mode and Frappé, Macchiato or Mocha for dark, with your pick of 14 accents. Based on the Catppuccin palette.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/></svg></div><h3>Widget styles</h3><p>Restyle home-screen widgets in eight looks, from Translucent and Solid to Gradient accent, Outline and Midnight, and set the corner radius and background opacity for all widgets or one at a time.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><circle cx="17.5" cy="6.5" r="3.5"/><path d="M6.5 14 10 20H3z"/><path d="m14 14 7 7M21 14l-7 7"/></svg></div><h3>Lucide icon pack</h3><p>About 240 line icons for your categories and accounts, tinted to match your theme, next to the free emoji.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg></div><h3>Celebrations</h3><p>A short confetti burst when Ready to budget reaches zero or you finish a reconciliation.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg></div><h3>A friendly greeting</h3><p>A hello with a few counts, like transactions to categorize and bills due this week, once a day on your start page, on Home and on Support Actua. Never any amounts.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></div><h3>Supporter badge</h3><p>A permanent badge, once or monthly. Pay what you like: every price gives the same badge.</p></article>
-        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></div><h3>Everything else stays free</h3><p>Budgeting, sync, backups and every other feature are free and open source. Supporter extras are purely cosmetic.</p></article>
-      </div>
-      <div class="actions perk-actions">
-        <a class="button primary" href="https://play.google.com/store/apps/details?id=com.azimulkabir.actua">
-          <svg class="icon-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19a1 1 0 0 0 1.5.87l16-9.5a1 1 0 0 0 0-1.74l-16-9.5A1 1 0 0 0 4 2.5z"/></svg>
-          Support Actua on Google Play
-        </a>
+      <figure class="video-frame">
+        <video controls preload="none" playsinline poster="images/actua-promo-poster.jpg" width="1920" height="1080" aria-label="Actua promo video: budget plan and table views, accounts and loans, the payoff planner, credit cards, reports and widgets">
+          <source src="images/actua-promo.mp4" type="video/mp4">
+          <p>Your browser can't play this video. <a href="images/actua-promo.mp4">Download the MP4</a>.</p>
+        </video>
+      </figure>
+    </section>
+
+    <section id="download" class="download section">
+      <div class="download-card">
+        <div>
+          <h2>Take your budget with you.</h2>
+          <p>Free and open source for Android 9 and newer. Start with the built-in demo or bring your own budget.</p>
+        </div>
+        <div class="download-actions">
+          <a class="button primary full-width" href="https://play.google.com/store/apps/details?id=com.azimulkabir.actua">
+            <svg class="icon-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19a1 1 0 0 0 1.5.87l16-9.5a1 1 0 0 0 0-1.74l-16-9.5A1 1 0 0 0 4 2.5z"/></svg>
+            Get it on Google Play
+          </a>
+          <div class="actions-row">
+            <a class="button secondary" href="https://github.com/azimul-kabir/actua/releases/latest">
+              <svg class="icon-svg" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+              GitHub Releases
+            </a>
+            <a class="button secondary" href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/azimul-kabir/actua">
+              <svg class="icon-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+              Obtainium
+            </a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -229,35 +232,43 @@
     </section>
     <!-- whats-new:end -->
 
-    <section id="download" class="download section">
-      <div class="download-card">
-        <div>
-          <div class="eyebrow">GET ACTUA</div>
-          <h2>Try Actua today.</h2>
-          <p>Install Actua from Google Play for automatic updates. You can also download the APK from GitHub Releases, or add Actua to Obtainium for update notifications and in-place upgrades.</p>
-        </div>
-        <div class="download-actions">
-          <a class="button primary full-width" href="https://play.google.com/store/apps/details?id=com.azimulkabir.actua">
-            <svg class="icon-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19a1 1 0 0 0 1.5.87l16-9.5a1 1 0 0 0 0-1.74l-16-9.5A1 1 0 0 0 4 2.5z"/></svg>
-            Get it on Google Play
-          </a>
-          <div class="actions-row">
-            <a class="button secondary" href="https://github.com/azimul-kabir/actua/releases/latest">
-              <svg class="icon-svg" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-              GitHub Releases
-            </a>
-            <a class="button secondary" href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/azimul-kabir/actua">
-              <svg class="icon-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-              Obtainium
-            </a>
-          </div>
-        </div>
+    <section id="supporters" class="section supporters">
+      <div class="section-heading">
+        <div class="eyebrow">Support Actua</div>
+        <h2>Give Actua your look.</h2>
+        <p>Budgeting always stays free. Supporters of the Google Play version unlock cosmetic extras under Manage &rarr; Appearance &rarr; Supporter extras.</p>
+      </div>
+      <div class="screenshot-grid perk-shots">
+        <a href="images/screenshots/light/accent-colors.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/accent-colors.jpg"><img src="images/screenshots/light/accent-colors.jpg" alt="Actua accent color picker with Violet, Teal, Amber, Rose, Forest, Ocean, Mono and Custom" width="670" height="1489" loading="lazy"></picture><span>Accent colors</span></a>
+        <a href="images/screenshots/light/custom-accent.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/custom-accent.jpg"><img src="images/screenshots/light/custom-accent.jpg" alt="Actua custom accent color picker with hex, hue, saturation and brightness controls" width="670" height="1489" loading="lazy"></picture><span>Custom accent</span></a>
+        <a href="images/screenshots/light/catppuccin.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/catppuccin.jpg"><img src="images/screenshots/light/catppuccin.jpg" alt="Actua Catppuccin theme picker with the Latte, Frappé, Macchiato and Mocha flavors and 14 accents" width="670" height="1489" loading="lazy"></picture><span>Catppuccin themes</span></a>
+        <a href="images/screenshots/light/app-icon.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/app-icon.jpg"><img src="images/screenshots/light/app-icon.jpg" alt="Actua app icon picker with the Actua 3.0 icon in Default, Dark, Mono, Light and more colors" width="670" height="1489" loading="lazy"></picture><span>App icons</span></a>
+        <a href="images/screenshots/light/widget-styles.jpg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/widget-styles.jpg"><img src="images/screenshots/light/widget-styles.jpg" alt="Actua widget style picker with eight styles, plus corner radius and background opacity" width="670" height="1489" loading="lazy"></picture><span>Widget styles</span></a>
+      </div>
+      <details class="expanded-content">
+        <summary>Explore all supporter extras</summary>
+      <div class="feature-grid">
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><path d="m9 15 3-6 3 6"/></svg></div><h3>App icons</h3><p>The Actua 3.0 icon in thirteen more colors for your home screen and app drawer, each also in the Classic design. The plain Classic icon is free.</p></article>
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="8" cy="10.5" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10.5" r="1"/></svg></div><h3>Accent colors</h3><p>Teal, Amber, Rose, Forest, Ocean and Mono recolor every screen to match, or pick any color of your own. Violet and Material You stay free for everyone.</p></article>
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="8" cy="10.5" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10.5" r="1"/></svg></div><h3>Catppuccin themes</h3><p>Latte for light mode and Frappé, Macchiato or Mocha for dark, with your pick of 14 accents. Based on the Catppuccin palette.</p></article>
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/></svg></div><h3>Widget styles</h3><p>Restyle home-screen widgets in eight looks, from Translucent and Solid to Gradient accent, Outline and Midnight, and set the corner radius and background opacity for all widgets or one at a time.</p></article>
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><circle cx="17.5" cy="6.5" r="3.5"/><path d="M6.5 14 10 20H3z"/><path d="m14 14 7 7M21 14l-7 7"/></svg></div><h3>Lucide icon pack</h3><p>About 240 line icons for your categories and accounts, tinted to match your theme, next to the free emoji.</p></article>
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg></div><h3>Celebrations</h3><p>A short confetti burst when Ready to budget reaches zero or you finish a reconciliation.</p></article>
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg></div><h3>A friendly greeting</h3><p>A hello with a few counts, like transactions to categorize and bills due this week, once a day on your start page, on Home and on Support Actua. Never any amounts.</p></article>
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></div><h3>Supporter badge</h3><p>A permanent badge, once or monthly. Pay what you like: every price gives the same badge.</p></article>
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></div><h3>Everything else stays free</h3><p>Budgeting, sync, backups and every other feature are free and open source. Supporter extras are purely cosmetic.</p></article>
+      </div>
+      </details>
+      <div class="actions perk-actions">
+        <a class="button primary" href="https://play.google.com/store/apps/details?id=com.azimulkabir.actua">
+          <svg class="icon-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19a1 1 0 0 0 1.5.87l16-9.5a1 1 0 0 0 0-1.74l-16-9.5A1 1 0 0 0 4 2.5z"/></svg>
+          Support Actua on Google Play
+        </a>
       </div>
     </section>
 
     <section id="community" class="section community">
       <div class="section-heading">
-        <div class="eyebrow">COMMUNITY</div>
         <h2>Help shape Actua.</h2>
         <p>Actua is built in the open. Join the community, test new releases, report bugs, or share feedback.</p>
       </div>
@@ -282,7 +293,7 @@
     </section>
 
     <section id="faq" class="faq section">
-      <div class="section-heading"><div class="eyebrow">FAQ</div><h2>Good to know.</h2></div>
+      <div class="section-heading"><h2>Frequently asked questions</h2></div>
       <details><summary>Is Actua free?</summary><p>Yes. Actua is free and open source under the GNU General Public License v3.0. You never need to pay or subscribe to use it. The Google Play build has an optional &ldquo;Support Actua&rdquo; purchase, once or as a monthly subscription you can cancel anytime in Google Play, if you want to chip in. Supporters also get cosmetic extras such as app icons, accent colors, Catppuccin themes and widget styles; budgeting always stays free.</p></details>
       <details><summary>Is Actua the official Actual Budget app?</summary><p>No. Actua is an independent open-source project and is not affiliated with or endorsed by Actual Budget.</p></details>
       <details><summary>What is Actual Budget?</summary><p>Actual Budget is a privacy-focused, local-first personal finance and budgeting application that you can self-host. Visit <a href="https://actualbudget.org/">actualbudget.org</a> to learn more.</p></details>
