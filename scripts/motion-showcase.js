@@ -62,19 +62,54 @@ if ('IntersectionObserver' in window) {
   document.querySelectorAll('[data-reveal]').forEach((node) => revealObserver.observe(node));
 }
 
-const tabList = document.querySelector('.tour-tabs');
+const toolbar = document.querySelector('.tour-toolbar');
+const tabList = toolbar.querySelector('.tour-tabs');
+const shareButton = toolbar.querySelector('.tour-copy-link');
+const shareStatus = toolbar.querySelector('.tour-share-status');
+const shareFallback = toolbar.querySelector('.tour-link-fallback');
+const shareInput = shareFallback.querySelector('input');
 const tabs = [...tabList.querySelectorAll('button')];
 const panels = tabs.map((tab) => document.getElementById(tab.getAttribute('aria-controls')));
-let activeIndex = 0;
+let activeIndex = -1;
+const pauseBudgetDemo = initializeBudgetDemo(document.querySelector('.budget-demo'));
 
 function setActiveTab(index, animate = false) {
+  if (index === activeIndex) return;
+
   activeIndex = index;
+  shareStatus.textContent = '';
+  shareFallback.hidden = true;
+  if (index !== 0) pauseBudgetDemo();
   tabs.forEach((tab, position) => {
     const isActive = position === index;
     tab.setAttribute('aria-selected', String(isActive));
     tab.tabIndex = isActive ? 0 : -1;
     panels[position].hidden = !isActive;
     panels[position].toggleAttribute('data-entering', animate && isActive);
+  });
+}
+
+function selectTab(index, historyMethod) {
+  setActiveTab(index, true);
+  const hash = `#${panels[index].id}`;
+  if (location.hash !== hash) history[historyMethod](null, '', hash);
+}
+
+function selectLinkedTab() {
+  const { hash } = location;
+  const target = document.getElementById(hash.slice(1));
+  const index = target ? panels.findIndex((panel) => panel.contains(target)) : -1;
+
+  if (index < 0) {
+    if (activeIndex < 0 || !hash || hash === '#screenshots') setActiveTab(0);
+    return;
+  }
+
+  setActiveTab(index);
+  requestAnimationFrame(() => {
+    if (location.hash !== hash) return;
+    const destination = target === panels[index] ? toolbar : target;
+    destination.scrollIntoView({ behavior: 'instant' });
   });
 }
 
@@ -85,12 +120,26 @@ tabs.forEach((tab, index) => {
   panels[index].setAttribute('role', 'tabpanel');
   panels[index].setAttribute('aria-labelledby', tab.id);
   panels[index].tabIndex = 0;
-  tab.addEventListener('click', () => {
-    if (index !== activeIndex) setActiveTab(index, true);
-  });
+  tab.addEventListener('click', () => selectTab(index, 'pushState'));
 });
-setActiveTab(activeIndex);
-tabList.hidden = false;
+toolbar.hidden = false;
+selectLinkedTab();
+window.addEventListener('hashchange', selectLinkedTab);
+
+shareButton.addEventListener('click', async () => {
+  const index = activeIndex;
+  const url = new URL(`#${panels[index].id}`, location.href).href;
+  try {
+    await navigator.clipboard.writeText(url);
+    if (index === activeIndex) shareStatus.textContent = 'Link copied.';
+  } catch {
+    if (index !== activeIndex) return;
+    shareInput.value = url;
+    shareFallback.hidden = false;
+    shareInput.focus();
+    shareInput.select();
+  }
+});
 
 tabList.addEventListener('keydown', (event) => {
   const directions = { ArrowLeft: -1, ArrowRight: 1 };
@@ -101,11 +150,77 @@ tabList.addEventListener('keydown', (event) => {
 
   event.preventDefault();
   const next = destination ?? (activeIndex + direction + tabs.length) % tabs.length;
-  if (next !== activeIndex) setActiveTab(next, true);
-  tabs[next].focus();
+  selectTab(next, 'replaceState');
+  tabs[next].focus({ preventScroll: true });
 });
 
 document.addEventListener('animationend', ({ target, animationName }) => {
   if (animationName === 'tour-phone') target.closest('.tour-panel').removeAttribute('data-entering');
   if (animationName === 'reveal') target.removeAttribute('data-visible');
 });
+
+function initializeBudgetDemo(demo) {
+  const controls = demo.querySelector('.demo-controls');
+  const play = demo.querySelector('.demo-play');
+  const progress = demo.querySelector('.demo-progress');
+  const frames = [...demo.querySelectorAll('.demo-frame')];
+  const durations = [3300, 5100];
+  const stageLabels = ['Choose a category', 'Move Money', 'Check the new balances'];
+  let frame = 0;
+  let timer;
+
+  function updatePlayButton() {
+    const last = frame === frames.length - 1;
+    const canAnimate = document.documentElement.dataset.motion === 'on';
+    if (timer !== undefined) play.textContent = 'Pause demo';
+    else if (last) play.textContent = canAnimate ? 'Replay demo' : 'Start over';
+    else if (!canAnimate) play.textContent = 'Next step';
+    else play.textContent = frame === 0 ? 'Play demo' : 'Resume demo';
+  }
+
+  function showFrame(index) {
+    frame = index;
+    frames.forEach((item, position) => { item.hidden = position !== index; });
+    progress.textContent = `Step ${frame + 1} of ${frames.length}: ${stageLabels[frame]}`;
+  }
+
+  function pause() {
+    clearTimeout(timer);
+    timer = undefined;
+    updatePlayButton();
+  }
+
+  function playNext() {
+    if (frame === frames.length - 1) {
+      pause();
+      return;
+    }
+    timer = setTimeout(() => {
+      showFrame(frame + 1);
+      playNext();
+    }, durations[frame]);
+    updatePlayButton();
+  }
+
+  controls.hidden = false;
+  showFrame(0);
+  updatePlayButton();
+  play.addEventListener('click', () => {
+    if (timer !== undefined) {
+      pause();
+    } else if (document.documentElement.dataset.motion === 'on') {
+      if (frame === frames.length - 1) showFrame(0);
+      playNext();
+    } else {
+      showFrame((frame + 1) % frames.length);
+      updatePlayButton();
+    }
+  });
+
+  const motionObserver = new MutationObserver(pause);
+  motionObserver.observe(document.documentElement, { attributeFilter: ['data-motion'] });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) pause();
+  });
+  return pause;
+}

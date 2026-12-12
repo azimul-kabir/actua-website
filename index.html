@@ -22,9 +22,9 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="stylesheet" href="motion.css?v=3">
+  <link rel="stylesheet" href="motion.css?v=4">
   <script src="scripts/screenshot-links.js" defer></script>
-  <script src="scripts/motion-showcase.js?v=1" defer></script>
+  <script src="scripts/motion-showcase.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -101,11 +101,21 @@
         <h2>A month with Actua.</h2>
         <p>Explore four parts of the app with screenshots from the built-in demo.</p>
       </div>
-        <div class="tour-tabs" hidden>
-          <button type="button" id="tab-plan" aria-controls="tour-plan">Make a plan</button>
-          <button type="button" id="tab-track" aria-controls="tour-track">Log spending</button>
-          <button type="button" id="tab-bills" aria-controls="tour-bills">Stay ahead</button>
-          <button type="button" id="tab-reports" aria-controls="tour-reports">See the whole picture</button>
+        <div class="tour-toolbar" hidden>
+          <div class="tour-tabs">
+            <button type="button" id="tab-plan" aria-controls="tour-plan">Make a plan</button>
+            <button type="button" id="tab-track" aria-controls="tour-track">Log spending</button>
+            <button type="button" id="tab-bills" aria-controls="tour-bills">Stay ahead</button>
+            <button type="button" id="tab-reports" aria-controls="tour-reports">See the whole picture</button>
+          </div>
+          <div class="tour-share">
+            <button type="button" class="tour-copy-link">Copy link</button>
+            <span class="tour-share-status" role="status"></span>
+          </div>
+          <label class="tour-link-fallback" hidden>
+            Copy this link
+            <input type="text" readonly>
+          </label>
         </div>
         <div class="tour-panels">
         <article id="tour-plan" class="tour-panel tour-plan">
@@ -113,10 +123,38 @@
             <p class="eyebrow">Plan and table views</p>
             <h3>Give your money a job.</h3>
             <p>Set aside money for the things you need and the things you’re saving for. Move it between categories when life changes.</p>
+            <a class="tour-demo-link" href="#move-money">See a $25 move ↓</a>
           </div>
           <figure class="tour-media">
             <div class="device"><picture><source media="(prefers-color-scheme: dark)" srcset="images/screenshots/dark/budget.jpg"><img src="images/screenshots/light/budget.jpg" alt="Actua budget plan with category targets and balances" width="670" height="1489" loading="lazy"></picture></div>
           </figure>
+          <section id="move-money" class="budget-demo" aria-labelledby="budget-demo-title">
+            <div class="demo-copy">
+              <h4 id="budget-demo-title">Move $25 to Groceries.</h4>
+              <p>Shift money from Dining Out and see both category balances update.</p>
+              <div class="demo-controls" hidden>
+                <button type="button" class="demo-play">Play demo</button>
+                <span class="demo-progress" role="status">Step 1 of 3</span>
+              </div>
+            </div>
+            <div class="demo-board">
+              <div class="demo-frame">
+                <strong>Choose a category</strong>
+                <p>Tap Dining Out’s available balance to open Move Money.</p>
+                <dl><div><dt>Dining Out</dt><dd>$160.00</dd></div><div><dt>Groceries</dt><dd>$75.00</dd></div></dl>
+              </div>
+              <div class="demo-frame">
+                <strong>Move Money</strong>
+                <p>Set the destination and amount, then tap the checkmark.</p>
+                <dl><div><dt>From</dt><dd>Dining Out</dd></div><div><dt>To</dt><dd>Groceries</dd></div><div><dt>Amount</dt><dd>$25.00</dd></div></dl>
+              </div>
+              <div class="demo-frame">
+                <strong>Check the new balances</strong>
+                <p>Dining Out goes down by $25 and Groceries goes up by the same amount.</p>
+                <dl><div><dt>Dining Out</dt><dd>$135.00</dd></div><div><dt>Groceries</dt><dd>$100.00</dd></div></dl>
+              </div>
+            </div>
+          </section>
         </article>
         <article id="tour-track" class="tour-panel tour-track">
           <div class="tour-copy">
@@ -238,21 +276,27 @@
           <h2>Make space for your plans.</h2>
           <p>Start with a demo or set up your own budget. Actua is free and open source on Android 9 and newer.</p>
         </div>
-        <div class="download-actions">
-          <a class="button primary full-width" href="https://play.google.com/store/apps/details?id=com.azimulkabir.actua">
-            <svg class="icon-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19a1 1 0 0 0 1.5.87l16-9.5a1 1 0 0 0 0-1.74l-16-9.5A1 1 0 0 0 4 2.5z"/></svg>
-            Get it on Google Play
-          </a>
-          <div class="actions-row">
-            <a class="button secondary" href="https://github.com/azimul-kabir/actua/releases/latest">
-              <svg class="icon-svg" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-              GitHub Releases
+        <div class="download-install">
+          <div class="download-actions">
+            <a class="button primary full-width" href="https://play.google.com/store/apps/details?id=com.azimulkabir.actua">
+              <svg class="icon-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19a1 1 0 0 0 1.5.87l16-9.5a1 1 0 0 0 0-1.74l-16-9.5A1 1 0 0 0 4 2.5z"/></svg>
+              Get it on Google Play
             </a>
-            <a class="button secondary" href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/azimul-kabir/actua">
-              <svg class="icon-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-              Obtainium
-            </a>
+            <div class="actions-row">
+              <a class="button secondary" href="https://github.com/azimul-kabir/actua/releases/latest">
+                <svg class="icon-svg" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+                GitHub Releases
+              </a>
+              <a class="button secondary" href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/azimul-kabir/actua">
+                <svg class="icon-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+                Obtainium
+              </a>
+            </div>
           </div>
+          <figure class="install-qr">
+            <img src="images/actua-google-play-qr.png" alt="QR code for Actua on Google Play" width="235" height="235" loading="lazy">
+            <figcaption>Scan to install</figcaption>
+          </figure>
         </div>
       </div>
     </section>
