@@ -48,7 +48,7 @@
           <div class="eyebrow">LEGAL &amp; PRIVACY</div>
           <h1>Privacy Policy</h1>
           <p class="legal-meta">
-            <span>Last updated: <time datetime="2026-12-13">13 December 2026</time></span><span class="legal-meta-separator" aria-hidden="true">·</span>
+            <span>Last updated: <time datetime="2026-12-24">24 December 2026</time></span><span class="legal-meta-separator" aria-hidden="true">·</span>
             <a href="https://github.com/azimul-kabir/actua/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">Source on GitHub ↗</a>
           </p>
         </header>
@@ -60,6 +60,8 @@
 
         <p>Actua connects directly to the Actual server <strong>you</strong> configure — your own self-hosted instance. Budget data (accounts, transactions, categories, budgets, rules, schedules and reports) is synchronized between that server and your device using Actual's end-to-end encrypted sync protocol, and a copy is kept in a local, on-device SQLite database so the app works offline.</p>
 
+        <p>Some of your Actua choices are stored in the budget too, so they follow it to your other devices: category and account icons, credit card and loan details, a few display settings, bank sync options, the month start day with its working day adjustment and weekend days, and the setup of reports you save in Insights (their names, periods, accounts and categories, never amounts). They sync with the same server as the rest of the budget. Insights itself is worked out on your device.</p>
+
         <p>Actua does not operate a server of its own, and your budget data is never sent to the developer or to any third party controlled by this project. Your budget syncs only with the Actual server you provide. Budget data goes anywhere else only if you set up or choose it: the <a href="#optional-ai-features">optional AI features</a> send selected details to your AI provider, and Google Drive and WebDAV backups send encrypted copies to your own storage.</p>
 
         <h2 id="credentials-and-encryption-keys">Credentials and encryption keys</h2>
@@ -68,7 +70,7 @@
 
         <h2 id="location-aware-payees">Location-aware payees</h2>
 
-        <p>Actua can optionally suggest payees based on your location while the app is open. This feature is off by default, requires you to explicitly grant foreground location permission, and does not run in the background. When enabled, any saved payee coordinates are stored as part of your budget data (local SQLite database and your Actual server, subject to the same sync described above) — not with any separate location or advertising service. You can inspect or delete saved payee locations at any time from Settings → Privacy → Payee Locations, or turn the feature off to stop recording new locations.</p>
+        <p>Actua can optionally suggest payees based on your location while the app is open. This feature is off by default, requires you to explicitly grant foreground location permission, and does not run in the background. When enabled, any saved payee coordinates are stored as part of your budget data (local SQLite database and your Actual server, subject to the same sync described above) — not with any separate location or advertising service. You can inspect or delete saved payee locations at any time from Manage → Privacy &amp; Security → Payee Locations, or turn the feature off to stop recording new locations.</p>
 
         <h2 id="imports">Imports</h2>
 
@@ -110,7 +112,7 @@
 
         <h2 id="diagnostics">Diagnostics</h2>
 
-        <p>Actua keeps a short log of recent app activity on your device (Settings → About → Diagnostics) to help troubleshoot problems: crashes, failed actions, screens opened, syncs, server requests and the steps of an OpenID sign-in (for example that the browser returned to Actua and how long it took). It records error types, code locations, request paths, status codes, timings and counts only. It never records error text, your server address, passwords, tokens, encryption keys or budget data. Entries older than seven days are deleted, and you can clear the log at any time. The log never leaves your device unless you copy, save or email the report yourself.</p>
+        <p>Actua keeps a short log of recent app activity on your device (Manage → About Actua → Diagnostics) to help troubleshoot problems: crashes, failed actions, screens opened, syncs, server requests and the steps of an OpenID sign-in (for example that the browser returned to Actua and how long it took). It records error types, code locations, request paths, status codes, timings and counts only. It never records error text, your server address, passwords, tokens, encryption keys or budget data. Entries older than seven days are deleted, and you can clear the log at any time. The log never leaves your device unless you copy, save or email the report yourself.</p>
 
         <h2 id="settings-backup">Settings backup</h2>
 
@@ -127,7 +129,7 @@
           <li>Actua requests least-privilege access strictly to files it creates (<code>https://www.googleapis.com/auth/drive.file</code>). It cannot access your other Google Drive files or folders.</li>
           <li>Backup archives are encrypted on-device before transmission using client-side authenticated AES-256-GCM encryption with a key derived from your backup password. Google cannot decrypt or view your budget contents.</li>
           <li>OAuth tokens and encryption keys are stored using the Android Keystore in private app storage and are explicitly excluded from Android cloud backups and device-to-device transfers.</li>
-          <li>You can disconnect Google Drive and revoke access at any time from Settings → Backups.</li>
+          <li>You can disconnect Google Drive and revoke access at any time from Manage → Connection &amp; Data → Backups.</li>
         </ul>
 
         <h2 id="webdav-backup">WebDAV backup</h2>
@@ -139,7 +141,7 @@
           <li>Backup archives are encrypted on your phone before they are sent, with the same client-side authenticated AES-256-GCM encryption used for Google Drive backups, using a backup password you choose. The server only receives encrypted files and the file and folder names Actua creates (a folder per budget and a date-based file name).</li>
           <li>Your WebDAV username and app password, and the backup password, are stored using the Android Keystore in private app storage and are explicitly excluded from Android cloud backups and device-to-device transfers.</li>
           <li>Connections use HTTPS by default. Plain HTTP is only used if you turn it on yourself, after a warning that your username and app password could then be read on the network. If the server uses a self-signed certificate, you can review and trust that one certificate for that server; hostname checking stays on.</li>
-          <li>You can disconnect WebDAV at any time from Settings → Backups. This makes Actua forget the address and passwords on your phone; it does not delete backups already on your server.</li>
+          <li>You can disconnect WebDAV at any time from Manage → Connection &amp; Data → Backups. This makes Actua forget the address and passwords on your phone; it does not delete backups already on your server.</li>
         </ul>
 
         <h2 id="receipt-scanning">Receipt scanning</h2>
@@ -150,7 +152,7 @@
           <li>The photo is read on your phone with Google ML Kit's text recognition, using a model that is bundled with the app. With the default on-device parser, Actua does not upload the receipt image or recognized text.</li>
           <li><strong>Google may receive technical diagnostics from ML Kit.</strong> The ML Kit library that does the reading can send technical diagnostics and usage data to Google over HTTPS: for example the phone model and Android version, Actua's package name and version, an installation identifier that is not meant to identify you, and how long a scan took or whether it failed. Google's ML Kit documentation lists this data and says it is not passed on to other companies. The data Google lists is technical metadata; it does not list receipt photos, recognized text or budget data. Actua cannot switch this reporting off. We have not confirmed that ML Kit's bundled text recognition models send it, because Google's list does not cover them, so this describes what the library can do. See <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener noreferrer">Google's ML Kit data disclosure</a>.</li>
           <li>A photo you take is written to the app's temporary cache only while it is read, and is deleted after the scan. Actua prepares a temporary compressed copy for the transaction form, which is removed when you leave the form unless you choose to keep it (see below). You can also scan a gallery photo or share a screenshot from another app using Android's temporary image access. Actua does not keep the recognized text.</li>
-          <li>A payment screen's payer and payment method rows are used only to suggest the account on this transaction. Payment account mappings you add (Settings → Transactions → Receipt photos → Payment accounts) are kept only on this device, are not in backups and are never sent.</li>
+          <li>A payment screen's payer and payment method rows are used only to suggest the account on this transaction. Payment account mappings you add (Manage → Transactions &amp; Accounts → Receipt photos → Payment accounts) are kept only on this device, are not in backups and are never sent.</li>
           <li>Nothing is saved from a scan until you check the transaction and tap Save.</li>
           <li>The camera app (not Actua) takes the photo, so Actua does not ask for camera permission.</li>
           <li>Latin, Chinese, Japanese, Korean and Devanagari scripts are read. Receipts in Cyrillic, Arabic, Hebrew, Thai, Greek or Bangla may be read badly or not at all.</li>
@@ -171,7 +173,7 @@
 
         <h3 id="choosing-a-receipt-photo-folder">Choosing a receipt photo folder</h3>
 
-        <p>In Settings → Transactions → Receipt photos you can choose a folder for new photos, for example on an SD card or in a folder that a sync app such as Nextcloud mirrors. This is off by default.</p>
+        <p>In Manage → Transactions &amp; Accounts → Receipt photos you can choose a folder for new photos, for example on an SD card or in a folder that a sync app such as Nextcloud mirrors. This is off by default.</p>
 
         <ul>
           <li>Photos in that folder are <strong>outside Actua's control</strong>: the app lock does not protect them, other apps with access to the folder can read them, and any app that syncs or backs up that folder will copy them. Actua includes readable photos in encrypted WebDAV backups when configured, as explained before the folder picker opens.</li>
@@ -234,7 +236,7 @@
 
         <h2 id="other-on-device-data">Other on-device data</h2>
 
-        <p>Actua keeps app settings, which bank-synced transactions you haven't viewed yet, how many transactions you've added (so the Google Play version can ask once whether you'd like to support Actua, and whether it has already asked you to rate Actua on Google Play), whether Google Play last reported you as an Actua Supporter and when it was last checked (so the Google Play version can show cosmetic Supporter extras), the optional nickname you can give the Supporter greeting and the date it last appeared, and similar display state on your device. None of it is sent anywhere. Support Actua purchases and subscriptions are paid and managed by Google Play; Actua never sees your payment details. The rating request in the Google Play version uses Google's in-app review sheet, which Google Play runs; Actua is not told whether you rated or what you wrote. Settings → About also has a Rate Actua row in the Google Play version that opens the same review sheet; Actua records nothing when you tap it.</p>
+        <p>Apart from the choices stored in <a href="#your-budget-data">your budget</a>, Actua keeps app settings, which bank-synced transactions you haven't viewed yet, how many transactions you've added (so the Google Play version can ask once whether you'd like to support Actua, and whether it has already asked you to rate Actua on Google Play), whether Google Play last reported you as an Actua Supporter and when it was last checked (so the Google Play version can show cosmetic Supporter extras), the optional nickname you can give the Supporter greeting and the date it last appeared, and similar display state on your device. None of it is sent anywhere. Support Actua purchases and subscriptions are paid and managed by Google Play; Actua never sees your payment details. The rating request in the Google Play version uses Google's in-app review sheet, which Google Play runs; Actua is not told whether you rated or what you wrote. Manage → About Actua also has a Rate Actua row in the Google Play version that opens the same review sheet; Actua records nothing when you tap it.</p>
 
         <h2 id="contact">Contact</h2>
 
