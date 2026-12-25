@@ -161,10 +161,10 @@
 
         <h3 id="keeping-a-receipt-photo">Keeping a receipt photo</h3>
 
-        <p>After a scan you can turn on &quot;Keep the receipt photo&quot; before saving the transaction:</p>
+        <p>After a scan you can turn on &quot;Keep the receipt photo&quot; before saving the transaction. &quot;Keep receipt photos&quot; in Manage → Transactions &amp; Accounts → Receipt photos, off by default, starts it on after each scan:</p>
 
         <ul>
-          <li>The photo is stored as a compressed copy (longest side 1600 pixels) in Actua's private storage on this phone, in a folder per budget, named after the transaction. You can open it again from the transaction and remove it there.</li>
+          <li>The photo is stored as a compressed copy (longest side 1600 pixels) in Actua's private storage on this phone, in a folder per budget, named after the transaction. You can open it again from the transaction or its details and remove it there.</li>
           <li>Photos are never synced to an Actual server. Encrypted WebDAV backups include kept photos from private storage and the currently accessible receipt folder, and restore them with their transactions. Local backups, Export archive and Google Drive backups still exclude photos. The transaction link is a file name, never a synced budget field. Android backup and device-to-device transfer exclude private photos.</li>
           <li>Restoring a WebDAV backup recovers its photos into private storage, including on another phone. Older backups without photos and re-downloading from Actual cannot recover them. Restoring preserves existing photos absent from the backup; restored copies take precedence over copies in the selected external folder.</li>
           <li>Deleting the transaction deletes its photo, and removing a budget from the device deletes that budget's photos.</li>
@@ -186,7 +186,7 @@
 
         <h2 id="optional-ai-features">Optional AI features</h2>
 
-        <p>Actua has no AI service of its own and includes no API key. These features stay off until you set up a provider in Manage → AI assistant with your own API key or your own server.</p>
+        <p>Actua has no AI service of its own and includes no API key. These features stay off until you set up a provider in Manage → AI assistant with your own API key or your own server. On a new install the AI assistant itself is off, and no AI feature is shown until you turn it on there.</p>
 
         <ul>
           <li><strong>You start every request.</strong> Each feature first shows where the data goes and asks you to confirm. Nothing is sent in the background.</li>
@@ -236,7 +236,7 @@
 
         <h2 id="other-on-device-data">Other on-device data</h2>
 
-        <p>Apart from the choices stored in <a href="#your-budget-data">your budget</a>, Actua keeps app settings, which bank-synced transactions you haven't viewed yet, how many transactions you've added (so the Google Play version can ask once whether you'd like to support Actua, and whether it has already asked you to rate Actua on Google Play), whether Google Play last reported you as an Actua Supporter and when it was last checked (so the Google Play version can show cosmetic Supporter extras), the optional nickname you can give the Supporter greeting and the date it last appeared, and similar display state on your device. None of it is sent anywhere. Support Actua purchases and subscriptions are paid and managed by Google Play; Actua never sees your payment details. The rating request in the Google Play version uses Google's in-app review sheet, which Google Play runs; Actua is not told whether you rated or what you wrote. Manage → About Actua also has a Rate Actua row in the Google Play version that opens the same review sheet; Actua records nothing when you tap it.</p>
+        <p>Apart from the choices stored in <a href="#your-budget-data">your budget</a>, Actua keeps app settings, which bank-synced transactions you haven't viewed yet, how many transactions you've added (so the Google Play version can ask once whether you'd like to support Actua, and whether it has already asked you to rate Actua on Google Play), whether Google Play last reported you as an Actua Supporter and when it was last checked (so the Google Play version can show cosmetic Supporter extras), the optional nickname you can give the Supporter greeting and the date it last appeared, and similar display state on your device. It also keeps your last eight global searches for each budget, until you remove them in search or remove the budget; they are not in backups. None of it is sent anywhere. Support Actua purchases and subscriptions are paid and managed by Google Play; Actua never sees your payment details. The rating request in the Google Play version uses Google's in-app review sheet, which Google Play runs; Actua is not told whether you rated or what you wrote. Manage → About Actua also has a Rate Actua row in the Google Play version that opens the same review sheet; Actua records nothing when you tap it.</p>
 
         <h2 id="contact">Contact</h2>
 
