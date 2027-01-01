@@ -40,11 +40,11 @@ The tour panels are visible in reading order without JavaScript. The script turn
 
 ### Promo video
 
-The video demo plays `images/actua-promo.mp4` (1080p landscape H.264, 71 seconds, about 4 MB) with the poster `images/actua-promo-poster.jpg`. It is self-hosted, so the page loads no third-party player or tracking, and `preload="none"` means the video only downloads when a visitor presses play. To replace it, overwrite both files and keep their names; Cloudflare Pages allows files up to 25 MiB.
+The video demo plays `images/actua-promo.mp4` (1080p landscape H.264, 30 seconds without sound, about 5 MB) with the poster `images/actua-promo-poster.jpg`. It is self-hosted, so the page loads no third-party player or tracking, and `preload="none"` means the video only downloads when a visitor presses play. To replace it, overwrite both files, keep their names and change the `?v=` after them in `index.html`; Cloudflare Pages allows files up to 25 MiB.
 
 ### Supporter extras
 
-The "Supporter extras" section (`#supporters`) describes the cosmetic perks of the Google Play version. Its screenshots live in `images/screenshots/{light,dark}/` as `accent-colors.jpg`, `custom-accent.jpg`, `catppuccin.jpg`, `app-icon.jpg` and `widget-styles.jpg`; keep the copy in line with Manage → Appearance → Supporter extras in the app. It also covers the Catppuccin themes and the greeting; only the Catppuccin themes have a screenshot.
+The "Supporter extras" section (`#supporters`) describes the cosmetic perks of the Google Play version. Its screenshots live in `images/screenshots/{light,dark}/` as `accent-colors.jpg`, `custom-accent.jpg`, `themes.jpg`, `app-icon.jpg` and `widget-styles.jpg`; keep the copy in line with Manage → Appearance → Supporter extras in the app. It also covers the greeting, which has no screenshot.
 
 The production website is:
 
