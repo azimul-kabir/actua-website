@@ -45,7 +45,15 @@
     </form>
     <div class="release-list">
       <!-- changelog:start -->
-      <details class="release-entry" id="v3.4.0" open>
+      <details class="release-entry" id="v3.4.1" open>
+        <summary><span class="release-version">Actua 3.4.1</span><time datetime="2027-01-02">2 January 2027</time></summary>
+        <div class="release-notes">
+          <h2>Fixed</h2>
+          <ul><li>Saving a category note no longer removes automations or month-end cleanup set up in Actual (<a href="https://github.com/azimul-kabir/actua/pull/2503">#2503</a>)</li><li>Budgets with an encryption key created in Actual 27.1.0 now open with the right password (<a href="https://github.com/azimul-kabir/actua/pull/2501">#2501</a>)</li><li>In the new design, changing Display size no longer makes the side bar appear or disappear (<a href="https://github.com/azimul-kabir/actua/pull/2492">#2492</a>)</li><li>Schedules on the 29th, 30th or 31st now use the last day of shorter months, as Actual 27.1.0 does (<a href="https://github.com/azimul-kabir/actua/pull/2502">#2502</a>)</li><li>Auto-posting schedules that move weekends to Friday no longer get stuck after a weekend date, and skipping a daily one goes to Monday (<a href="https://github.com/azimul-kabir/actua/pull/2504">#2504</a>)</li></ul>
+          <div class="release-links"><a href="#v3.4.1">Link to 3.4.1</a><a href="https://github.com/azimul-kabir/actua/releases/tag/v3.4.1">GitHub release ↗</a></div>
+        </div>
+      </details>
+      <details class="release-entry" id="v3.4.0">
         <summary><span class="release-version">Actua 3.4.0</span><time datetime="2026-12-31">31 December 2026</time></summary>
         <div class="release-notes">
           <h2>Added</h2>
