@@ -45,7 +45,17 @@
     </form>
     <div class="release-list">
       <!-- changelog:start -->
-      <details class="release-entry" id="v3.4.1" open>
+      <details class="release-entry" id="v3.4.2" open>
+        <summary><span class="release-version">Actua 3.4.2</span><time datetime="2027-01-02">2 January 2027</time></summary>
+        <div class="release-notes">
+          <h2>Added</h2>
+          <ul><li>Rules and report filters support Actual 27.1.0&#39;s &quot;account group&quot; and &quot;has none of tags&quot; conditions (<a href="https://github.com/azimul-kabir/actua/pull/2508">#2508</a>)</li></ul>
+          <h2>Fixed</h2>
+          <ul><li>Rules with an &quot;account group is not&quot; or &quot;does not contain&quot; condition from Actual no longer change every transaction (<a href="https://github.com/azimul-kabir/actua/pull/2508">#2508</a>)</li><li>Rule splits by percentage that add up to 100% no longer leave a cent unassigned (<a href="https://github.com/azimul-kabir/actua/pull/2518">#2518</a>)</li><li>Bank sync no longer clears a transaction&#39;s saved bank ID when the bank sends none (<a href="https://github.com/azimul-kabir/actua/pull/2519">#2519</a>)</li><li>CAMT.053 files with batch payments that list no amount per item no longer import the full amount once per item (<a href="https://github.com/azimul-kabir/actua/pull/2517">#2517</a>)</li><li>Approximate schedules that repeat every 1 or 2 days no longer look paid because of the previous payment (<a href="https://github.com/azimul-kabir/actua/pull/2520">#2520</a>)</li><li>Custom reports for &quot;Last month&quot; no longer include this month (<a href="https://github.com/azimul-kabir/actua/pull/2523">#2523</a>)</li><li>Month-end cleanup gives leftover cents to the same categories as Actual 27.1.0, and adding a cleanup group on two devices no longer duplicates it (<a href="https://github.com/azimul-kabir/actua/pull/2524">#2524</a>)</li><li>Report filters with &quot;not one of&quot; no longer leave out transactions without a payee or category (<a href="https://github.com/azimul-kabir/actua/pull/2522">#2522</a>)</li><li>Report filters on notes and tags also check the main transaction&#39;s note for split lines, as Actual 27.1.0 does (<a href="https://github.com/azimul-kabir/actua/pull/2521">#2521</a>)</li></ul>
+          <div class="release-links"><a href="#v3.4.2">Link to 3.4.2</a><a href="https://github.com/azimul-kabir/actua/releases/tag/v3.4.2">GitHub release ↗</a></div>
+        </div>
+      </details>
+      <details class="release-entry" id="v3.4.1">
         <summary><span class="release-version">Actua 3.4.1</span><time datetime="2027-01-02">2 January 2027</time></summary>
         <div class="release-notes">
           <h2>Fixed</h2>
